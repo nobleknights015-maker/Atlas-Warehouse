@@ -1,0 +1,23 @@
+{
+  "id": "research-bedrock-custom-dimensions-procedural-planets-20261130",
+  "kind": "research",
+  "title": "Bedrock custom dimensions, persistent procedural planets and scripted jigsaw cities",
+  "summary": "Official void-only dimension definitions, public Backrooms examples (publisher claims, not source audits), deterministic streamed surface/caves, native scripted jigsaw reuse, 16-chunk city planning, chunk readiness, bounded jobs, persistent versioned generation, RPG loot, atmosphere, travel and staged BDS/client validation. First prove one persistent terrain tile and one native city in custom dimension; no whole-planet prefill or claim of live success.",
+  "tags": [
+    "minecraft-bedrock",
+    "custom-dimensions",
+    "nullframe",
+    "procedural-generation",
+    "jigsaw",
+    "persistence",
+    "terrain",
+    "caves",
+    "rpg-loot",
+    "testing"
+  ],
+  "source": "warehouse/studies/bedrock-custom-dimensions-procedural-planets-2026-11-30.md",
+  "confidence": "reviewed",
+  "visibility": "public",
+  "created_at": "2026-11-30T22:10:00+00:00",
+  "updated_at": "2026-11-30T22:10:00+00:00"
+}
