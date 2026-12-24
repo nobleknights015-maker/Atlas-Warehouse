@@ -290,7 +290,7 @@ Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/tree/f2042409dc
 
 ### Atlas Tool Hub 0.2.0 offline components
 
-**operations · unverified** · operations-atlas-tool-hub-0-2-0-offline-c-1c123b3f38
+**operations · tested** · operations-atlas-tool-hub-0-2-0-offline-c-1c123b3f38
 
 Bundled and smoke-tested three exact upstream standalone Python utilities for notebook creation, runbook checks and subtitle cleanup; observed existing Codex CLI; all 25 archive sources indexed and pinned, no full upstream pinned runtime installations and no extra services.
 

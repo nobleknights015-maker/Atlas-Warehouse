@@ -10,8 +10,16 @@
     "tool-hub"
   ],
   "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/5201c68700cba05dc55825f3c44d25ee02733707/warehouse/tool_hub/runtime-status.json",
-  "confidence": "unverified",
+  "confidence": "tested",
   "visibility": "public",
   "created_at": "2026-12-24T20:05:20+00:00",
-  "updated_at": "2026-12-24T20:05:20+00:00"
+  "updated_at": "2026-12-24T20:05:47+00:00",
+  "reviews": [
+    {
+      "at": "2026-12-24T20:05:47+00:00",
+      "by": "nobleknights015-maker",
+      "level": "tested",
+      "evidence": "Exact archive SHA-256 verified for 02, 15, 16; selected source and license reviewed and copied byte-for-byte. Python isolated smoke tests passed notebook experiment/tutorial and overwrite refusal, runbook valid/broken fixtures, and SRT timestamp/dedup cleanup. Private plugin release readback matched all three scripts, manifest and offline skill; public runtime-status.json readback reports 25 entries. Scope is selected components only, not whole upstream installs or host-wide deployment."
+    }
+  ]
 }
