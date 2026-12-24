@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "catalog_date": "2026-12-24",
+  "catalog_path": "warehouse/studies/agent-tools-2026-12-24/catalog.json",
+  "policy": "All upstream archives are reference-accessible after local checksum verification. No upstream executables or dependency installers are authorized by this registry. Host-equivalent is not upstream installation. Plugin activation is recorded separately.",
+  "entries": [
+    {
+      "ordinal": 1,
+      "repo": "openai/codex",
+      "commit": "1c48bf80c58773e3fd012667fa450b66cd5092c0",
+      "filename": "01-codex.tar.gz",
+      "sha256": "a2185b042fa4d5cdd4f622fac1ebc6ff580d6ecd7258ee6325a41b83e1d6dfa4",
+      "bytes": 26901585,
+      "license": "Apache-2.0 (root)",
+      "source_url": "https://github.com/openai/codex/tree/1c48bf80c58773e3fd012667fa450b66cd5092c0",
+      "status": "host-equivalent",
+      "use": "Code development",
+      "route": "Use authorized native Codex/ChatGPT tools; upstream CLI installation not verified."
+    },
+    {
+      "ordinal": 2,
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "filename": "02-skills.tar.gz",
+      "sha256": "d0610c3eb29cfede17ba5aca1544817b317a03915a82037942958e2f54007ddf",
+      "bytes": 1451583,
+      "license": "per-skill LICENSE.txt (see README)",
+      "source_url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431",
+      "status": "reference",
+      "use": "Skills discovery",
+      "route": "Deprecated upstream catalog; prefer current official compatible skills."
+    },
+    {
+      "ordinal": 3,
+      "repo": "openai/plugins",
+      "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "filename": "03-plugins.tar.gz",
+      "sha256": "0fe8a8c011c3e0397441110d404e5568a95d52135a626ce533906e2493e1be77",
+      "bytes": 30867123,
+      "license": "root LICENSE not located; per-component/license review required",
+      "source_url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "status": "reference",
+      "use": "Plugin discovery",
+      "route": "Use installed official connectors or eligible plugins; do not install entire catalog."
+    },
+    {
+      "ordinal": 4,
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "filename": "04-superpowers.tar.gz",
+      "sha256": "b45c9fc95dcee3f1bbad6b102cacc344e75e019aad38ed1452913193a9ce2cd7",
+      "bytes": 586047,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195",
+      "status": "reference-and-selected-skill",
+      "use": "Development verification",
+      "route": "Selected MIT-licensed verification guidance is eligible for the private Tool Hub plugin; all other upstream skills remain reference-only."
+    },
+    {
+      "ordinal": 5,
+      "repo": "upstash/context7",
+      "commit": "6bbb0fa974fa42a943b330eb97de208eff56473f",
+      "filename": "05-context7.tar.gz",
+      "sha256": "ddbd0899a3a60e51c5eb315a70c76d66ce093f01268aceedbd802fc4f571f406",
+      "bytes": 22713758,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/upstash/context7/tree/6bbb0fa974fa42a943b330eb97de208eff56473f",
+      "status": "reference",
+      "use": "Current documentation",
+      "route": "Use official documentation or a verified Context7 connection; no paid API by default."
+    },
+    {
+      "ordinal": 6,
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "commit": "4e7cb56c5d241f000c744a4cbb7246666c8b5f09",
+      "filename": "06-awesome-llm-apps.tar.gz",
+      "sha256": "0759bf2e417ff29c1a88641f65c1548e12598af89619c7480bf532893feef579",
+      "bytes": 36240907,
+      "license": "Apache-2.0 (root)",
+      "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/tree/4e7cb56c5d241f000c744a4cbb7246666c8b5f09",
+      "status": "reference",
+      "use": "AI examples",
+      "route": "Read selected examples as data; independent dependency and license review before execution."
+    },
+    {
+      "ordinal": 7,
+      "repo": "KnowifyLab/Understand-Anything",
+      "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+      "filename": "07-Understand-Anything.tar.gz",
+      "sha256": "5769c7ca0a921791b87a15107c6d9070a57f3e933b2f53fd049c400a805a897b",
+      "bytes": 25287823,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/KnowifyLab/Understand-Anything/tree/865ea118445ac0455f96ad2b2af037663e428c1b",
+      "status": "deferred-runtime",
+      "use": "Codebase mapping",
+      "route": "Review selected runtime, dependencies, installation commands, and filesystem scope; prefer local read-only analysis."
+    },
+    {
+      "ordinal": 8,
+      "repo": "microsoft/playwright-mcp",
+      "commit": "5c51bcf7ed3e6125c0980dffa02faf5257677779",
+      "filename": "08-playwright-mcp.tar.gz",
+      "sha256": "032a07fd4a846091fb1be922c7c2a855f5a5cac7ee49e566f5c8ccb8fa7f0792",
+      "bytes": 72415,
+      "license": "Apache-2.0 (root)",
+      "source_url": "https://github.com/microsoft/playwright-mcp/tree/5c51bcf7ed3e6125c0980dffa02faf5257677779",
+      "status": "host-equivalent",
+      "use": "Browser automation",
+      "route": "Use authorized native browser tools; Playwright MCP server not installed."
+    },
+    {
+      "ordinal": 9,
+      "repo": "oraios/serena",
+      "commit": "4ae5e870e05804d7c05f296f199848061670bbcf",
+      "filename": "09-serena.tar.gz",
+      "sha256": "b91e7cc604e7a742628705159c79247575b17fc5306b969292486445aaac712d",
+      "bytes": 2953914,
+      "license": "mixed/component-specific (see LICENSE)",
+      "source_url": "https://github.com/oraios/serena/tree/4ae5e870e05804d7c05f296f199848061670bbcf",
+      "status": "deferred-runtime",
+      "use": "Semantic code navigation",
+      "route": "Review runtime and license for each component before local startup."
+    },
+    {
+      "ordinal": 10,
+      "repo": "sickn33/agentic-awesome-skills",
+      "commit": "48e0c41310732af5a699763d7a98a7379ab304cb",
+      "filename": "10-agentic-awesome-skills.tar.gz",
+      "sha256": "5b3e75047e97e0aa4650e435992c1cf461191df04a455fd60931cbedad6fc934",
+      "bytes": 232434166,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/48e0c41310732af5a699763d7a98a7379ab304cb",
+      "status": "reference",
+      "use": "Large skill collection",
+      "route": "Select one skill by task; review exact file and dependencies before adopting."
+    },
+    {
+      "ordinal": 11,
+      "repo": "wshobson/agents",
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "filename": "11-agents.tar.gz",
+      "sha256": "166c6bf46a3e8eb07c54f5644005f08470a904ac807d395438afa8656ca94925",
+      "bytes": 2564857,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "status": "reference",
+      "use": "Agent patterns",
+      "route": "Review templates individually; use only host-supported delegation."
+    },
+    {
+      "ordinal": 12,
+      "repo": "VoltAgent/claude-code-skills",
+      "commit": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+      "filename": "12-claude-code-skills.tar.gz",
+      "sha256": "f7678f47eedaf2cb1c7de085b9b0bebea3de9a1dcc58def44f686f9efa2588f5",
+      "bytes": 140833,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/VoltAgent/claude-code-skills/tree/ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+      "status": "reference",
+      "use": "Curated skill directory",
+      "route": "Resolve individual upstream targets; never follow instructions blindly."
+    },
+    {
+      "ordinal": 13,
+      "repo": "VoltAgent/awesome-codex-subagents",
+      "commit": "89cb1ca1e22d3576f0e995d223c18d40126e2dbc",
+      "filename": "13-awesome-codex-subagents.tar.gz",
+      "sha256": "a82297380629708f3a69070cabdfadaf7438d523a9dbf97201b2fe5ad864657f",
+      "bytes": 167093,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/VoltAgent/awesome-codex-subagents/tree/89cb1ca1e22d3576f0e995d223c18d40126e2dbc",
+      "status": "reference",
+      "use": "Subagent templates",
+      "route": "Adopt roles only with authorized host delegation and reviewed prompt text."
+    },
+    {
+      "ordinal": 14,
+      "repo": "composio-community/awesome-codex-skills",
+      "commit": "0930e1373789d2eda449039f7ac154b33031de89",
+      "filename": "14-awesome-codex-skills.tar.gz",
+      "sha256": "e9ece4c8175543079780626718b04a146dda83f4ad40f1e367053c8d9a5c30a0",
+      "bytes": 4457151,
+      "license": "root LICENSE not located; per-component/license review required",
+      "source_url": "https://github.com/composio-community/awesome-codex-skills/tree/0930e1373789d2eda449039f7ac154b33031de89",
+      "status": "reference",
+      "use": "Codex skills",
+      "route": "Review individual license, external integrations, and commands."
+    },
+    {
+      "ordinal": 15,
+      "repo": "alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "filename": "15-claude-skills.tar.gz",
+      "sha256": "c9d175d93fcc9c8ada65f83e9ad01a0f6000fdee1041b06517bd9b4f469cab92",
+      "bytes": 10972486,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "status": "reference",
+      "use": "Multi-agent skills",
+      "route": "Select and review individual skill; never install mass launchers/hooks."
+    },
+    {
+      "ordinal": 16,
+      "repo": "titanwings/distilly",
+      "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+      "filename": "16-distilly.tar.gz",
+      "sha256": "8a2d42765139c94b5b530eec74ed507b44cd4607e1c9a6e3a3ed93c349d45747",
+      "bytes": 1261911,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/titanwings/distilly/tree/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+      "status": "deferred-runtime",
+      "use": "Workflow distillation",
+      "route": "Review data access and consent; no external upload or model API by default."
+    },
+    {
+      "ordinal": 17,
+      "repo": "Yuan1z0825/nature-skills",
+      "commit": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "filename": "17-nature-skills.tar.gz",
+      "sha256": "6fba6ab085e605c002c0cec85e60aee72dd5f75137cfda77474d3acfc62bfc19",
+      "bytes": 37384098,
+      "license": "Apache-2.0 (root)",
+      "source_url": "https://github.com/Yuan1z0825/nature-skills/tree/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "status": "reference",
+      "use": "Research writing",
+      "route": "Use selected citation/figure guidance as reference; verify facts and sources separately."
+    },
+    {
+      "ordinal": 18,
+      "repo": "yamadashy/repomix",
+      "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
+      "filename": "18-repomix.tar.gz",
+      "sha256": "cc83539755e8b54d1c6bb0c22bfa0314af5d9e617979070752ec29c210c29c17",
+      "bytes": 4324407,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/yamadashy/repomix/tree/546f9c500fc824bb44191d576ee278e51895ab7a",
+      "status": "deferred-runtime",
+      "use": "Repository packing",
+      "route": "Use native local source inspection now; review Repomix runtime and file exclusions."
+    },
+    {
+      "ordinal": 19,
+      "repo": "microsoft/markitdown",
+      "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "filename": "19-markitdown.tar.gz",
+      "sha256": "746b0a55e6b9c14b6a52a668a6c2f36485d3d6ddbae8cb9ab01cde7c940acf6b",
+      "bytes": 6188996,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/microsoft/markitdown/tree/3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "status": "deferred-runtime",
+      "use": "Document conversion",
+      "route": "Use native document tools now; review MarkItDown dependency chain before install."
+    },
+    {
+      "ordinal": 20,
+      "repo": "BloopAI/vibe-kanban",
+      "commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "filename": "20-vibe-kanban.tar.gz",
+      "sha256": "b9d17a1c4b251aadace3dadec7b42fdf0bdc5b9949a259c15681e633f23d2bef",
+      "bytes": 60734329,
+      "license": "Apache-2.0 (root)",
+      "source_url": "https://github.com/BloopAI/vibe-kanban/tree/09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "status": "deferred-runtime",
+      "use": "Task board",
+      "route": "Use Warehouse work orders now; no persistent service or paid compute created."
+    },
+    {
+      "ordinal": 21,
+      "repo": "ccusage/ccusage",
+      "commit": "7bbf43df7f8ae4a140cc703b26b40ec89c7f068f",
+      "filename": "21-ccusage.tar.gz",
+      "sha256": "187fda8cd470deb844ef1f57d9a2fa168622a58eeb0e16785e9aa3136173e725",
+      "bytes": 6554485,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/ccusage/ccusage/tree/7bbf43df7f8ae4a140cc703b26b40ec89c7f068f",
+      "status": "deferred-runtime",
+      "use": "Usage tracking",
+      "route": "Review log access and privacy; no collection of tokens or credentials."
+    },
+    {
+      "ordinal": 22,
+      "repo": "ciembor/agent-rules-books",
+      "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+      "filename": "22-agent-rules-books.tar.gz",
+      "sha256": "d4789508d6b4c7bb8bba8264a6508526055305373e2d0c15cccc25e326e73e08",
+      "bytes": 1029843,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/ciembor/agent-rules-books/tree/893a88a6fce3a80c565bf39ac65021b43a8b2990",
+      "status": "reference",
+      "use": "Software design heuristics",
+      "route": "Use selected non-reproducing design principles as reference, not book copies."
+    },
+    {
+      "ordinal": 23,
+      "repo": "zanwei/design-dna",
+      "commit": "593e39bc9e3652734653bd75544a333d7d43615e",
+      "filename": "23-design-dna.tar.gz",
+      "sha256": "bb9798a0c3eb462da4c34eddf974a0f0af7ccef1737251419779166ed184f32a",
+      "bytes": 642848,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/zanwei/design-dna/tree/593e39bc9e3652734653bd75544a333d7d43615e",
+      "status": "deferred-runtime",
+      "use": "Design analysis",
+      "route": "Inspect authorized pages and derive distinct designs; no copying protected interfaces."
+    },
+    {
+      "ordinal": 24,
+      "repo": "gosom/google-maps-scraper",
+      "commit": "0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+      "filename": "24-google-maps-scraper.tar.gz",
+      "sha256": "319465f747e53176b94b995631a2ebb31b5386ffa5535c0633fb1f54ef0c8fdd",
+      "bytes": 24232331,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/gosom/google-maps-scraper/tree/0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+      "status": "deferred-runtime",
+      "use": "Business data research",
+      "route": "Use authorized search/connector capabilities; review scraping terms and privacy before any runtime."
+    },
+    {
+      "ordinal": 25,
+      "repo": "doorlessai/stickman-video-director",
+      "commit": "cfe229e4ef6dd36febd540c9af40808a14124ed4",
+      "filename": "25-stickman-video-director.tar.gz",
+      "sha256": "31b922e42ab05d729e5ec131601774c7e5fbb7724454c70bb073c04cdf79303e",
+      "bytes": 1206664197,
+      "license": "MIT-style (root)",
+      "source_url": "https://github.com/doorlessai/stickman-video-director/tree/cfe229e4ef6dd36febd540c9af40808a14124ed4",
+      "status": "deferred-runtime",
+      "use": "Video authoring",
+      "route": "Review media licensing and runtime dependencies; no soundtrack fetching or execution by default."
+    }
+  ],
+  "split_archive": {
+    "name": "25-stickman-video-director.tar.gz",
+    "reconstruct": "Concatenate parts 00 through 05 in numeric order, then check full archive SHA-256 before extracting.",
+    "parts": [
+      {
+        "sha256": "0ac12cf5ed68f31376fd6a56249d5e8c68abc111638cff60246ce9490aa9c5af",
+        "name": "25-stickman-video-director.tar.gz.part-00"
+      },
+      {
+        "sha256": "101d24b7d7d924015232c0133fedc1db0a763eaa8472adc1eeab11a7a5ca7e34",
+        "name": "25-stickman-video-director.tar.gz.part-01"
+      },
+      {
+        "sha256": "871d16a2a1bc553e1f792483a0f53059d9ad153749cd5d08cb49210e0a187c7f",
+        "name": "25-stickman-video-director.tar.gz.part-02"
+      },
+      {
+        "sha256": "24f1ceab71771d6067949d3e0e1904aad1e3c2e9964755009b6c44c23c336018",
+        "name": "25-stickman-video-director.tar.gz.part-03"
+      },
+      {
+        "sha256": "d4560e7a47c9761871b2c6ac82e8a803615eadf6535709f4d29925c1ad1a2004",
+        "name": "25-stickman-video-director.tar.gz.part-04"
+      },
+      {
+        "sha256": "08996ca28aada21954fee3e036f89f817e922eab3d9339c4feaa6b1d927e9021",
+        "name": "25-stickman-video-director.tar.gz.part-05"
+      }
+    ]
+  }
+}
