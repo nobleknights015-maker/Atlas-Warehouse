@@ -4,7 +4,7 @@
 
 Repository: https://github.com/nobleknights015-maker/Atlas-Warehouse
 
-Inventory: 110 active records; 0 open work orders.
+Inventory: 113 active records; 0 open work orders.
 
 ## Retrieval procedure
 
@@ -18,7 +18,7 @@ To deposit public-safe, source-backed lessons, submit an authorized /atlas recei
 - **engine**: 7
 - **lore**: 1
 - **pixel-art**: 47
-- **research**: 10
+- **research**: 13
 - **workflow**: 21
 
 ## Knowledge shelves
@@ -671,6 +671,14 @@ Evidence-backed synthesis of architecture-first level design: facility purpose a
 
 Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/aeon-environment-worldbuilding-and-a20-quality-gate-2026-11-17.md. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-aeon-functional-environments-a20-20261117.json)
 
+### Agent tool source archive catalog (25 pinned repositories)
+
+**research · unverified** · research-agent-tool-source-archive-cata-aaed10a4f8
+
+25 independently verified public GitHub repository identities, pinned commit snapshots, archive SHA-256 and sizes, license notes and capability classifications. Original tarballs downloaded as data; not installed or executed. Search the catalog for tools; all tools are quarantined pending per-tool security and license review. Archive bytes are retained separately from the public repository, subject to private storage verification.
+
+Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/agent-tools-2026-12-24/catalog.json. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-agent-tool-source-archive-cata-aaed10a4f8.json)
+
 ### Bearframe two-game design and production reference
 
 **research · unverified** · research-bearframe-two-game-design-and-9f93b4c09f
@@ -678,6 +686,14 @@ Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/wareh
 Spoiler-free, source-backed handbook for Ghost Signal Expanded and Aeon Circuit The Silent Wake. Covers world and map authoring, stealth pressure and recovery, RPG encounter scaling and economy, quests and cutscene state, presentation, accessibility, persistence, Android QA and release. Includes worked design examples and reusable authoring, experiment and verification cards. Research and proposals only; no gameplay or device verification.
 
 Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/f974f9c1a8b4da14a9c8163fd7e06a1cd0daad3f/warehouse/studies/bearframe-two-game-design-research-2026-11-17.md. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-bearframe-two-game-design-and-9f93b4c09f.json)
+
+### Bedrock custom dimensions, persistent procedural planets and scripted jigsaw cities
+
+**research · reviewed** · research-bedrock-custom-dimensions-procedural-planets-20261130
+
+Official void-only dimension definitions, public Backrooms examples (publisher claims, not source audits), deterministic streamed surface/caves, native scripted jigsaw reuse, 16-chunk city planning, chunk readiness, bounded jobs, persistent versioned generation, RPG loot, atmosphere, travel and staged BDS/client validation. First prove one persistent terrain tile and one native city in custom dimension; no whole-planet prefill or claim of live success.
+
+Source: warehouse/studies/bedrock-custom-dimensions-procedural-planets-2026-11-30.md. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-bedrock-custom-dimensions-procedural-planets-20261130.json)
 
 ### Deep JRPG battle presentation research and v1 audit
 
@@ -726,6 +742,14 @@ Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/fb1f254aa6
 Read21 primary educator/creator/tool sources and audited local assets. Research covers S N W E anatomy, whole-body phases, armor ownership, occlusion, pixel clusters, rig limits, floor contacts, JRPG cadence, action families and later character transfer. Core correction: fit whole-body poses to reference before native contour drawing and motion; masks, fixed bone lengths and export checks are not artistic acceptance. Full sources, limitations, forensic findings and pass/fail plan committed; no art/engine changed or final side fix claimed.
 
 Source: warehouse/studies/unit09-animation-research-round44/FINDINGS.md; SOURCES.md; CORRECTION_PLAN.md. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-round44-all-cardinal-whole-bod-fad0ef2bf3.json)
+
+### Starbound Frontier — Minecraft Bedrock worldbuilding, Star Odyssey visual compatibility, NPC/enemy design and distinct alien worlds
+
+**research · reviewed** · research-starbound-frontier-bedrock-worldbuilding-2026-11-23
+
+Public-safe in-depth study based on direct pack inspection and Bedrock creator documentation. Five-world identity matrix; preserve Minecraft survival loop; matching 16x16 terrain textures; distinct ecology, settlements, NPC roles, sci-fi enemies, machinery, vehicle and dimension constraints, integration/QA rules. [PACK]/[DOC]/[DESIGN]/[TEST] evidence labels preserved. No paid pack assets bundled.
+
+Source: warehouse/studies/starbound-frontier-bedrock-worldbuilding-research-2026-11-23.md. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/research/research-starbound-frontier-bedrock-worldbuilding-2026-11-23.json)
 
 ### World and battle animation 23-source study
 

@@ -3,14 +3,14 @@
   "purpose": "Public project-knowledge retrieval for Auren and Atlas VI",
   "source_repository": "nobleknights015-maker/Atlas-Warehouse",
   "privacy": "PUBLIC: no private chats, credentials or personal memories",
-  "record_count": 112,
+  "record_count": 113,
   "open_order_count": 0,
   "aisles": {
     "asset-standards": 24,
     "engine": 7,
     "lore": 1,
     "pixel-art": 47,
-    "research": 12,
+    "research": 13,
     "workflow": 21
   },
   "records": [
@@ -1411,32 +1411,6 @@
       "summary": "Root parenting alone left floating strands. Crawler vines now overlap deck moss patch; orbital vines overlap shell patch and inherit its transform. Old saved family recipes repaired on regeneration. 896 native connected-component probes pass. Other-unit gallery shows existing Echo, Heavy Sentinel, Archive Sentinel and drone prototypes. CI pending."
     },
     {
-      "id": "research-aeon-functional-environments-a20-20261117",
-      "title": "Aeon Circuit environment construction and worldbuilding: functional 32px rooms and A20",
-      "kind": "research",
-      "confidence": "unverified",
-      "tags": [
-        "aeon-circuit",
-        "bearframe",
-        "environment-art",
-        "worldbuilding",
-        "facility-planning",
-        "map-building",
-        "32px",
-        "spatial-design",
-        "pixel-art",
-        "collision",
-        "wayfinding",
-        "atlas-warehouse",
-        "a20",
-        "visual-qa"
-      ],
-      "path": "warehouse/records/research/research-aeon-functional-environments-a20-20261117.json",
-      "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/aeon-environment-worldbuilding-and-a20-quality-gate-2026-11-17.md",
-      "updated_at": "2026-11-18T02:44:31+00:00",
-      "summary": "Evidence-backed synthesis of architecture-first level design: facility purpose and causality; diegetic/formal circulation and reachability; landmark hierarchy, authentic tile and object layers; localized decay; visual depth, door occlusion, lighting, runtime screenshots and owner-approval gates. Applied privately to one noncanonical A20 QA room with unchanged original Ghost Signal engine and separate source-art layers. This record is not a complete, canonical or owner-approved campaign map."
-    },
-    {
       "id": "research-aeon-world-menus-combat-20261115",
       "title": "Aeon Circuit connected maps, worldbuilding, interactive events, menus and combat research, 2026-11-15",
       "kind": "research",
@@ -1463,6 +1437,50 @@
       "summary": "Owner-requested source-grounded research and integration blueprint. One Ghost Signal-rendered persistent world composed of discrete 32x32 four-cardinal maps with explicit portal graph, atomic transitions and per-map save deltas. Shared typed event conditions/effects drive doors, salvage, Echo dialogue, quest knowledge, security and encounter outcomes. Original Ghost Signal-styled JRPG menus share touch/gamepad/keyboard focus and transactional item/equipment actions. Compare PSIV-style whole-party command planning with verified sequential combat; use authored telegraphed encounters. Prioritize two connected maps with real travel/reload before expanding to a 6-9-map expedition. Proposals are NOT evidence of implemented production maps or final physical Moto G tests. Public archive excludes private Revision 4.10 revelations."
     },
     {
+      "id": "research-aeon-functional-environments-a20-20261117",
+      "title": "Aeon Circuit environment construction and worldbuilding: functional 32px rooms and A20",
+      "kind": "research",
+      "confidence": "unverified",
+      "tags": [
+        "aeon-circuit",
+        "bearframe",
+        "environment-art",
+        "worldbuilding",
+        "facility-planning",
+        "map-building",
+        "32px",
+        "spatial-design",
+        "pixel-art",
+        "collision",
+        "wayfinding",
+        "atlas-warehouse",
+        "a20",
+        "visual-qa"
+      ],
+      "path": "warehouse/records/research/research-aeon-functional-environments-a20-20261117.json",
+      "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/aeon-environment-worldbuilding-and-a20-quality-gate-2026-11-17.md",
+      "updated_at": "2026-11-18T02:44:31+00:00",
+      "summary": "Evidence-backed synthesis of architecture-first level design: facility purpose and causality; diegetic/formal circulation and reachability; landmark hierarchy, authentic tile and object layers; localized decay; visual depth, door occlusion, lighting, runtime screenshots and owner-approval gates. Applied privately to one noncanonical A20 QA room with unchanged original Ghost Signal engine and separate source-art layers. This record is not a complete, canonical or owner-approved campaign map."
+    },
+    {
+      "id": "research-agent-tool-source-archive-cata-aaed10a4f8",
+      "title": "Agent tool source archive catalog (25 pinned repositories)",
+      "kind": "research",
+      "confidence": "unverified",
+      "tags": [
+        "agent-tools",
+        "codex",
+        "licenses",
+        "security",
+        "skills",
+        "source-archive"
+      ],
+      "path": "warehouse/records/research/research-agent-tool-source-archive-cata-aaed10a4f8.json",
+      "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/agent-tools-2026-12-24/catalog.json",
+      "updated_at": "2026-12-24T19:42:58+00:00",
+      "summary": "25 independently verified public GitHub repository identities, pinned commit snapshots, archive SHA-256 and sizes, license notes and capability classifications. Original tarballs downloaded as data; not installed or executed. Search the catalog for tools; all tools are quarantined pending per-tool security and license review. Archive bytes are retained separately from the public repository, subject to private storage verification."
+    },
+    {
       "id": "research-bearframe-two-game-design-and-9f93b4c09f",
       "title": "Bearframe two-game design and production reference",
       "kind": "research",
@@ -1485,9 +1503,9 @@
     },
     {
       "id": "research-bedrock-custom-dimensions-procedural-planets-20261130",
-      "kind": "research",
       "title": "Bedrock custom dimensions, persistent procedural planets and scripted jigsaw cities",
-      "summary": "Official void-only dimension definitions, public Backrooms examples (publisher claims, not source audits), deterministic streamed surface/caves, native scripted jigsaw reuse, 16-chunk city planning, chunk readiness, bounded jobs, persistent versioned generation, RPG loot, atmosphere, travel and staged BDS/client validation. First prove one persistent terrain tile and one native city in custom dimension; no whole-planet prefill or claim of live success.",
+      "kind": "research",
+      "confidence": "reviewed",
       "tags": [
         "minecraft-bedrock",
         "custom-dimensions",
@@ -1500,10 +1518,10 @@
         "rpg-loot",
         "testing"
       ],
+      "path": "warehouse/records/research/research-bedrock-custom-dimensions-procedural-planets-20261130.json",
       "source": "warehouse/studies/bedrock-custom-dimensions-procedural-planets-2026-11-30.md",
-      "confidence": "reviewed",
       "updated_at": "2026-11-30T22:10:00+00:00",
-      "path": "warehouse/records/research/research-bedrock-custom-dimensions-procedural-planets-20261130.json"
+      "summary": "Official void-only dimension definitions, public Backrooms examples (publisher claims, not source audits), deterministic streamed surface/caves, native scripted jigsaw reuse, 16-chunk city planning, chunk readiness, bounded jobs, persistent versioned generation, RPG loot, atmosphere, travel and staged BDS/client validation. First prove one persistent terrain tile and one native city in custom dimension; no whole-planet prefill or claim of live success."
     },
     {
       "id": "research-deep-jrpg-battle-presentation-7431443a37",
@@ -1642,7 +1660,7 @@
       "path": "warehouse/records/research/research-starbound-frontier-bedrock-worldbuilding-2026-11-23.json",
       "source": "warehouse/studies/starbound-frontier-bedrock-worldbuilding-research-2026-11-23.md",
       "updated_at": "2026-11-23T21:30:00+00:00",
-      "summary": "Public-safe pack audit and worldbuilding research for 5 distinctive Minecraft-like alien worlds, character/NPC and hostile creature design, procedural settlements, mechanics and Bedrock constraints. Evidence labels preserved."
+      "summary": "Public-safe in-depth study based on direct pack inspection and Bedrock creator documentation. Five-world identity matrix; preserve Minecraft survival loop; matching 16x16 terrain textures; distinct ecology, settlements, NPC roles, sci-fi enemies, machinery, vehicle and dimension constraints, integration/QA rules. [PACK]/[DOC]/[DESIGN]/[TEST] evidence labels preserved. No paid pack assets bundled."
     },
     {
       "id": "research-world-and-battle-animation-23-d21cc2dfe4",

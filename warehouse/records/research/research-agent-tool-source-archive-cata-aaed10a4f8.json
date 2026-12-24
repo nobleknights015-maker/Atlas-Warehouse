@@ -1,0 +1,19 @@
+{
+  "id": "research-agent-tool-source-archive-cata-aaed10a4f8",
+  "kind": "research",
+  "title": "Agent tool source archive catalog (25 pinned repositories)",
+  "summary": "25 independently verified public GitHub repository identities, pinned commit snapshots, archive SHA-256 and sizes, license notes and capability classifications. Original tarballs downloaded as data; not installed or executed. Search the catalog for tools; all tools are quarantined pending per-tool security and license review. Archive bytes are retained separately from the public repository, subject to private storage verification.",
+  "tags": [
+    "agent-tools",
+    "codex",
+    "licenses",
+    "security",
+    "skills",
+    "source-archive"
+  ],
+  "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/studies/agent-tools-2026-12-24/catalog.json",
+  "confidence": "unverified",
+  "visibility": "public",
+  "created_at": "2026-12-24T19:42:58+00:00",
+  "updated_at": "2026-12-24T19:42:58+00:00"
+}
