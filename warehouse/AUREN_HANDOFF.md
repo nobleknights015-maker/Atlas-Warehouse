@@ -282,7 +282,7 @@ Source: Founder-approved Bearframe RPG reference images and art-direction correc
 
 ### Atlas Warehouse intake recovery and schema repair 2026-12-24
 
-**operations · unverified** · operations-atlas-warehouse-intake-recover-6041adee7e
+**operations · tested** · operations-atlas-warehouse-intake-recover-6041adee7e
 
 Intake run 51652876357 failed because the Starbound Frontier research record lacked created_at and public visibility. Restored created_at from original commit 44fc0758b3a3ac4faeb073f2fa60c85b5d72ac57 and set visibility to public without altering research content. Repair commit ece02c1001487b867189c52e44a72536b40effbb; locally validated all 112 existing records and passed 21 tests. GitHub validation run 51655023565 and retried intake run 51652876357 both passed; master index readback confirmed 113 records including the 25-tool source catalog. For future intake failures inspect runner logs, validate all records, repair metadata from provenance, retry the failed workflow, then verify index and record. No third-party tool execution.
 
