@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-24",
+  "hub_release": "0.2.0",
+  "scope": "Selected component installation in the private plugin package and current local execution workspace, not full upstream tool deployment. No ongoing server or paid service.",
+  "status_counts": {
+    "archives": 25,
+    "selected_upstream_utility_repositories": 3,
+    "adapted_guidance_repositories": 1,
+    "preexisting_host_cli_repositories": 1,
+    "fully_installed_pinned_upstream_repositories": 0
+  },
+  "tests": {
+    "notebook": "experiment/tutorial generation and overwrite refusal passed",
+    "runbook": "valid synthetic and broken sample scoring passed; heuristic only",
+    "subtitles": "synthetic SRT timestamp and duplicate removal passed",
+    "codex": "codex --version returned 0.172.0-alpha.2; pre-existing and not pinned"
+  },
+  "rollback": "Use prior private Tool Hub release or remove selected components from the user-controlled package; no system packages changed.",
+  "entries": [
+    {
+      "ordinal": 1,
+      "repo": "openai/codex",
+      "commit": "1c48bf80c58773e3fd012667fa450b66cd5092c0",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use authorized native Codex/ChatGPT tools; upstream CLI installation not verified.",
+      "status": "pre-existing host CLI observed, not pinned source build"
+    },
+    {
+      "ordinal": 2,
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Deprecated upstream catalog; prefer current official compatible skills.",
+      "status": "selected component bundled and tested",
+      "component": {
+        "ordinal": 2,
+        "repo": "openai/skills",
+        "commit": "49f948faa9258a0c61caceaf225e179651397431",
+        "archive_sha256": "d0610c3eb29cfede17ba5aca1544817b317a03915a82037942958e2f54007ddf",
+        "files": {
+          "skills/.curated/jupyter-notebook/LICENSE.txt": {
+            "path": "notebook/LICENSE.txt",
+            "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+          },
+          "skills/.curated/jupyter-notebook/assets/experiment-template.ipynb": {
+            "path": "notebook/assets/experiment-template.ipynb",
+            "sha256": "25f85914103cd84244e20ef378f59097479c72481cd18d3a931354d107c3f300"
+          },
+          "skills/.curated/jupyter-notebook/assets/tutorial-template.ipynb": {
+            "path": "notebook/assets/tutorial-template.ipynb",
+            "sha256": "704a809c09c7c9e6e5c437860df95524412b50c58571a14204610d73e0744765"
+          },
+          "skills/.curated/jupyter-notebook/scripts/new_notebook.py": {
+            "path": "notebook/scripts/new_notebook.py",
+            "sha256": "a004e2ea3115edb24313928be0be6d1dc07e571d7ca6c1b24375f0569c616d2f"
+          }
+        },
+        "scope": "selected standalone offline utility only",
+        "dependencies": "Python standard library"
+      }
+    },
+    {
+      "ordinal": 3,
+      "repo": "openai/plugins",
+      "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use installed official connectors or eligible plugins; do not install entire catalog.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 4,
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Selected MIT-licensed verification guidance is eligible for the private Tool Hub plugin; all other upstream skills remain reference-only.",
+      "status": "reviewed adapted guidance bundled, not full upstream plugin"
+    },
+    {
+      "ordinal": 5,
+      "repo": "upstash/context7",
+      "commit": "6bbb0fa974fa42a943b330eb97de208eff56473f",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use official documentation or a verified Context7 connection; no paid API by default.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 6,
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "commit": "4e7cb56c5d241f000c744a4cbb7246666c8b5f09",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Read selected examples as data; independent dependency and license review before execution.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 7,
+      "repo": "KnowifyLab/Understand-Anything",
+      "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review selected runtime, dependencies, installation commands, and filesystem scope; prefer local read-only analysis.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 8,
+      "repo": "microsoft/playwright-mcp",
+      "commit": "5c51bcf7ed3e6125c0980dffa02faf5257677779",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use authorized native browser tools; Playwright MCP server not installed.",
+      "status": "native browser equivalent, upstream MCP not installed"
+    },
+    {
+      "ordinal": 9,
+      "repo": "oraios/serena",
+      "commit": "4ae5e870e05804d7c05f296f199848061670bbcf",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review runtime and license for each component before local startup.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 10,
+      "repo": "sickn33/agentic-awesome-skills",
+      "commit": "48e0c41310732af5a699763d7a98a7379ab304cb",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Select one skill by task; review exact file and dependencies before adopting.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 11,
+      "repo": "wshobson/agents",
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review templates individually; use only host-supported delegation.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 12,
+      "repo": "VoltAgent/claude-code-skills",
+      "commit": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Resolve individual upstream targets; never follow instructions blindly.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 13,
+      "repo": "VoltAgent/awesome-codex-subagents",
+      "commit": "89cb1ca1e22d3576f0e995d223c18d40126e2dbc",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Adopt roles only with authorized host delegation and reviewed prompt text.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 14,
+      "repo": "composio-community/awesome-codex-skills",
+      "commit": "0930e1373789d2eda449039f7ac154b33031de89",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review individual license, external integrations, and commands.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 15,
+      "repo": "alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Select and review individual skill; never install mass launchers/hooks.",
+      "status": "selected component bundled and tested",
+      "component": {
+        "ordinal": 15,
+        "repo": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "archive_sha256": "c9d175d93fcc9c8ada65f83e9ad01a0f6000fdee1041b06517bd9b4f469cab92",
+        "files": {
+          "LICENSE": {
+            "path": "runbook/LICENSE.txt",
+            "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151"
+          },
+          "business-operations/skills/knowledge-ops/scripts/runbook_validator.py": {
+            "path": "runbook/runbook_validator.py",
+            "sha256": "385fa0a7bb6d4fe3535411f4c6f4a4cf9c375baceba179f6e1dde60d0f055128"
+          }
+        },
+        "scope": "selected standalone offline utility only",
+        "dependencies": "Python standard library"
+      }
+    },
+    {
+      "ordinal": 16,
+      "repo": "titanwings/distilly",
+      "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review data access and consent; no external upload or model API by default.",
+      "status": "selected component bundled and tested",
+      "component": {
+        "ordinal": 16,
+        "repo": "titanwings/distilly",
+        "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+        "archive_sha256": "8a2d42765139c94b5b530eec74ed507b44cd4607e1c9a6e3a3ed93c349d45747",
+        "files": {
+          "LICENSE": {
+            "path": "subtitles/LICENSE.txt",
+            "sha256": "4364a2b804d4c6e6c1ab47226c7b48b7364701e1827b83c600d0c4ba46d009ec"
+          },
+          "tools/research/srt_to_transcript.py": {
+            "path": "subtitles/srt_to_transcript.py",
+            "sha256": "14886d9362c799088f8cf7cd57c1a3677a5649d6408136d7d2a058f2ab21a310"
+          }
+        },
+        "scope": "selected standalone offline utility only",
+        "dependencies": "Python standard library"
+      }
+    },
+    {
+      "ordinal": 17,
+      "repo": "Yuan1z0825/nature-skills",
+      "commit": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use selected citation/figure guidance as reference; verify facts and sources separately.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 18,
+      "repo": "yamadashy/repomix",
+      "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use native local source inspection now; review Repomix runtime and file exclusions.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 19,
+      "repo": "microsoft/markitdown",
+      "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use native document tools now; review MarkItDown dependency chain before install.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 20,
+      "repo": "BloopAI/vibe-kanban",
+      "commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use Warehouse work orders now; no persistent service or paid compute created.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 21,
+      "repo": "ccusage/ccusage",
+      "commit": "7bbf43df7f8ae4a140cc703b26b40ec89c7f068f",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review log access and privacy; no collection of tokens or credentials.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 22,
+      "repo": "ciembor/agent-rules-books",
+      "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use selected non-reproducing design principles as reference, not book copies.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 23,
+      "repo": "zanwei/design-dna",
+      "commit": "593e39bc9e3652734653bd75544a333d7d43615e",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Inspect authorized pages and derive distinct designs; no copying protected interfaces.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 24,
+      "repo": "gosom/google-maps-scraper",
+      "commit": "0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Use authorized search/connector capabilities; review scraping terms and privacy before any runtime.",
+      "status": "reference or deferred runtime"
+    },
+    {
+      "ordinal": 25,
+      "repo": "doorlessai/stickman-video-director",
+      "commit": "cfe229e4ef6dd36febd540c9af40808a14124ed4",
+      "source_archive_verified": true,
+      "full_pinned_runtime_installed": false,
+      "route": "Review media licensing and runtime dependencies; no soundtrack fetching or execution by default.",
+      "status": "reference or deferred runtime"
+    }
+  ]
+}
