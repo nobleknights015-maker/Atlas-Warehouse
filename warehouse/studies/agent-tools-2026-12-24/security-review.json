@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "status": "bounded static intake review; quarantined; NOT approved to execute",
+  "status": "expanded static intake review; quarantined; NOT approved to execute",
   "method": "Read all 25 tar streams without extracting, importing, installing, or executing any member. Enumerated member types, documentation, license files, dependency/build manifests, executable mode, links and path safety. Sampled selected execution/agent surfaces (up to 4 MiB per repository, max 200 KB per file) for shell-pipe download, process execution, eval/exec, credential-access and prompt-instruction markers. Counts are heuristic indicators, not confirmed vulnerabilities. No dependency CVE scan or exhaustive line-by-line audit.",
   "totals": {
     "entries": 119097,
@@ -909,5 +909,621 @@
       ],
       "sampled_bytes": 101891
     }
-  ]
+  ],
+  "expanded_scan": {
+    "method": "Additional pass scanned text source/config/documentation files with recognized extensions or selected build filenames, with at most 2 MiB per text file. Counted generic pattern hits and potential credential-shaped literals, without recording credential values. These may be examples, test fixtures or documentation; findings are not vulnerability determinations.",
+    "entries": [
+      {
+        "repo": "openai/codex",
+        "commit": "1c48bf80c58773e3fd012667fa450b66cd5092c0",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 12647,
+          "files": 11461,
+          "text_files_scanned": 9042,
+          "dependency_or_build_manifests": 202,
+          "execution_or_agent_surfaces": 159,
+          "executable_files": 55,
+          "docs": 71,
+          "license_files": 10,
+          "possible_credential_literals": 25,
+          "links": 1
+        },
+        "risk_pattern_file_counts": {
+          "network_access": 71,
+          "process_execution": 93,
+          "credential_access": 659,
+          "shell_download_pipe": 4,
+          "dynamic_execution": 144,
+          "agent_prompt_instructions": 61
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "a2185b042fa4d5cdd4f622fac1ebc6ff580d6ecd7258ee6325a41b83e1d6dfa4",
+        "bytes": 26901585
+      },
+      {
+        "repo": "openai/skills",
+        "commit": "49f948faa9258a0c61caceaf225e179651397431",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 1031,
+          "files": 783,
+          "docs": 109,
+          "text_files_scanned": 704,
+          "license_files": 46,
+          "executable_files": 10,
+          "execution_or_agent_surfaces": 5
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 90,
+          "network_access": 192,
+          "agent_prompt_instructions": 5,
+          "dynamic_execution": 21,
+          "shell_download_pipe": 3,
+          "process_execution": 13
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "d0610c3eb29cfede17ba5aca1544817b317a03915a82037942958e2f54007ddf",
+        "bytes": 1451583
+      },
+      {
+        "repo": "openai/plugins",
+        "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 8398,
+          "files": 5881,
+          "text_files_scanned": 5202,
+          "docs": 787,
+          "executable_files": 143,
+          "execution_or_agent_surfaces": 141,
+          "license_files": 22,
+          "dependency_or_build_manifests": 28,
+          "possible_credential_literals": 11,
+          "oversized_text_skipped": 1
+        },
+        "risk_pattern_file_counts": {
+          "network_access": 433,
+          "shell_download_pipe": 10,
+          "credential_access": 385,
+          "process_execution": 66,
+          "agent_prompt_instructions": 14,
+          "dynamic_execution": 37
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "0fe8a8c011c3e0397441110d404e5568a95d52135a626ce533906e2493e1be77",
+        "bytes": 30867123
+      },
+      {
+        "repo": "obra/superpowers",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 312,
+          "files": 239,
+          "text_files_scanned": 219,
+          "execution_or_agent_surfaces": 66,
+          "license_files": 1,
+          "docs": 19,
+          "executable_files": 61,
+          "dependency_or_build_manifests": 3
+        },
+        "risk_pattern_file_counts": {
+          "dynamic_execution": 4,
+          "credential_access": 10,
+          "agent_prompt_instructions": 6,
+          "process_execution": 9,
+          "network_access": 3
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "b45c9fc95dcee3f1bbad6b102cacc344e75e019aad38ed1452913193a9ce2cd7",
+        "bytes": 586047
+      },
+      {
+        "repo": "upstash/context7",
+        "commit": "6bbb0fa974fa42a943b330eb97de208eff56473f",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 867,
+          "files": 696,
+          "text_files_scanned": 398,
+          "docs": 49,
+          "execution_or_agent_surfaces": 16,
+          "license_files": 9,
+          "dependency_or_build_manifests": 12,
+          "possible_credential_literals": 3
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 88,
+          "network_access": 31,
+          "dynamic_execution": 18,
+          "agent_prompt_instructions": 3,
+          "process_execution": 3
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "ddbd0899a3a60e51c5eb315a70c76d66ce093f01268aceedbd802fc4f571f406",
+        "bytes": 22713758
+      },
+      {
+        "repo": "Shubhamsaboo/awesome-llm-apps",
+        "commit": "4e7cb56c5d241f000c744a4cbb7246666c8b5f09",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 2266,
+          "files": 1760,
+          "text_files_scanned": 1388,
+          "executable_files": 16,
+          "execution_or_agent_surfaces": 44,
+          "license_files": 10,
+          "docs": 184,
+          "dependency_or_build_manifests": 168
+        },
+        "risk_pattern_file_counts": {
+          "process_execution": 20,
+          "credential_access": 252,
+          "shell_download_pipe": 6,
+          "network_access": 102,
+          "agent_prompt_instructions": 10,
+          "dynamic_execution": 9
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "0759bf2e417ff29c1a88641f65c1548e12598af89619c7480bf532893feef579",
+        "bytes": 36240907
+      },
+      {
+        "repo": "KnowifyLab/Understand-Anything",
+        "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 822,
+          "files": 716,
+          "text_files_scanned": 512,
+          "execution_or_agent_surfaces": 19,
+          "license_files": 2,
+          "docs": 24,
+          "dependency_or_build_manifests": 11,
+          "executable_files": 2
+        },
+        "risk_pattern_file_counts": {
+          "shell_download_pipe": 10,
+          "network_access": 26,
+          "credential_access": 5,
+          "process_execution": 14,
+          "agent_prompt_instructions": 2,
+          "dynamic_execution": 3
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "5769c7ca0a921791b87a15107c6d9070a57f3e933b2f53fd049c400a805a897b",
+        "bytes": 25287823
+      },
+      {
+        "repo": "microsoft/playwright-mcp",
+        "commit": "5c51bcf7ed3e6125c0980dffa02faf5257677779",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 57,
+          "files": 45,
+          "text_files_scanned": 37,
+          "execution_or_agent_surfaces": 10,
+          "dependency_or_build_manifests": 3,
+          "license_files": 1,
+          "docs": 2,
+          "executable_files": 4
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 7,
+          "network_access": 4,
+          "process_execution": 4
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "032a07fd4a846091fb1be922c7c2a855f5a5cac7ee49e566f5c8ccb8fa7f0792",
+        "bytes": 72415
+      },
+      {
+        "repo": "oraios/serena",
+        "commit": "4ae5e870e05804d7c05f296f199848061670bbcf",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 1654,
+          "files": 1229,
+          "text_files_scanned": 903,
+          "execution_or_agent_surfaces": 20,
+          "docs": 7,
+          "dependency_or_build_manifests": 16,
+          "license_files": 1
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 8,
+          "shell_download_pipe": 3,
+          "network_access": 17,
+          "process_execution": 28,
+          "agent_prompt_instructions": 16,
+          "dynamic_execution": 5
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "b91e7cc604e7a742628705159c79247575b17fc5306b969292486445aaac712d",
+        "bytes": 2953914
+      },
+      {
+        "repo": "sickn33/agentic-awesome-skills",
+        "commit": "48e0c41310732af5a699763d7a98a7379ab304cb",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 66683,
+          "files": 46749,
+          "text_files_scanned": 42999,
+          "execution_or_agent_surfaces": 497,
+          "executable_files": 60,
+          "docs": 12863,
+          "license_files": 7025,
+          "dependency_or_build_manifests": 170,
+          "oversized_text_skipped": 4,
+          "possible_credential_literals": 34,
+          "links": 2
+        },
+        "risk_pattern_file_counts": {
+          "network_access": 2668,
+          "credential_access": 4737,
+          "agent_prompt_instructions": 388,
+          "shell_download_pipe": 86,
+          "process_execution": 648,
+          "dynamic_execution": 456
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "5b3e75047e97e0aa4650e435992c1cf461191df04a455fd60931cbedad6fc934",
+        "bytes": 232434166
+      },
+      {
+        "repo": "wshobson/agents",
+        "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 2112,
+          "files": 1253,
+          "text_files_scanned": 1230,
+          "execution_or_agent_surfaces": 167,
+          "links": 1,
+          "license_files": 1,
+          "dependency_or_build_manifests": 6,
+          "docs": 210,
+          "executable_files": 11
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 109,
+          "network_access": 74,
+          "agent_prompt_instructions": 11,
+          "process_execution": 24,
+          "dynamic_execution": 10,
+          "shell_download_pipe": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "166c6bf46a3e8eb07c54f5644005f08470a904ac807d395438afa8656ca94925",
+        "bytes": 2564857
+      },
+      {
+        "repo": "VoltAgent/claude-code-skills",
+        "commit": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 8,
+          "files": 6,
+          "text_files_scanned": 3,
+          "license_files": 1,
+          "docs": 1
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "f7678f47eedaf2cb1c7de085b9b0bebea3de9a1dcc58def44f686f9efa2588f5",
+        "bytes": 140833
+      },
+      {
+        "repo": "VoltAgent/awesome-codex-subagents",
+        "commit": "89cb1ca1e22d3576f0e995d223c18d40126e2dbc",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 212,
+          "files": 196,
+          "text_files_scanned": 195,
+          "license_files": 2,
+          "docs": 15
+        },
+        "risk_pattern_file_counts": {},
+        "unsafe_path_or_link_count": 0,
+        "sha256": "a82297380629708f3a69070cabdfadaf7438d523a9dbf97201b2fe5ad864657f",
+        "bytes": 167093
+      },
+      {
+        "repo": "composio-community/awesome-codex-skills",
+        "commit": "0930e1373789d2eda449039f7ac154b33031de89",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 2013,
+          "files": 1101,
+          "docs": 885,
+          "text_files_scanned": 1045,
+          "license_files": 18,
+          "dependency_or_build_manifests": 2,
+          "executable_files": 21
+        },
+        "risk_pattern_file_counts": {
+          "shell_download_pipe": 8,
+          "network_access": 10,
+          "credential_access": 16,
+          "process_execution": 5,
+          "agent_prompt_instructions": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "e9ece4c8175543079780626718b04a146dda83f4ad40f1e367053c8d9a5c30a0",
+        "bytes": 4457151
+      },
+      {
+        "repo": "alirezarezvani/claude-skills",
+        "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 7784,
+          "files": 4013,
+          "text_files_scanned": 3887,
+          "execution_or_agent_surfaces": 219,
+          "links": 1731,
+          "docs": 575,
+          "license_files": 12,
+          "executable_files": 139,
+          "dependency_or_build_manifests": 6,
+          "possible_credential_literals": 12
+        },
+        "risk_pattern_file_counts": {
+          "network_access": 99,
+          "agent_prompt_instructions": 38,
+          "dynamic_execution": 42,
+          "credential_access": 293,
+          "process_execution": 88,
+          "shell_download_pipe": 7
+        },
+        "unsafe_path_or_link_count": 1731,
+        "sha256": "c9d175d93fcc9c8ada65f83e9ad01a0f6000fdee1041b06517bd9b4f469cab92",
+        "bytes": 10972486
+      },
+      {
+        "repo": "titanwings/distilly",
+        "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 156,
+          "files": 133,
+          "text_files_scanned": 104,
+          "execution_or_agent_surfaces": 5,
+          "license_files": 1,
+          "docs": 12,
+          "executable_files": 10,
+          "dependency_or_build_manifests": 2,
+          "possible_credential_literals": 1
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 14,
+          "agent_prompt_instructions": 2,
+          "process_execution": 6,
+          "network_access": 3
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "8a2d42765139c94b5b530eec74ed507b44cd4607e1c9a6e3a3ed93c349d45747",
+        "bytes": 1261911
+      },
+      {
+        "repo": "Yuan1z0825/nature-skills",
+        "commit": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 1145,
+          "files": 917,
+          "text_files_scanned": 787,
+          "execution_or_agent_surfaces": 16,
+          "license_files": 3,
+          "docs": 82,
+          "executable_files": 29,
+          "dependency_or_build_manifests": 9
+        },
+        "risk_pattern_file_counts": {
+          "process_execution": 39,
+          "network_access": 24,
+          "credential_access": 34
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "6fba6ab085e605c002c0cec85e60aee72dd5f75137cfda77474d3acfc62bfc19",
+        "bytes": 37384098
+      },
+      {
+        "repo": "yamadashy/repomix",
+        "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 1863,
+          "files": 1524,
+          "text_files_scanned": 1244,
+          "docs": 16,
+          "executable_files": 4,
+          "execution_or_agent_surfaces": 31,
+          "links": 12,
+          "dependency_or_build_manifests": 15,
+          "license_files": 1,
+          "possible_credential_literals": 1
+        },
+        "risk_pattern_file_counts": {
+          "process_execution": 17,
+          "dynamic_execution": 4,
+          "credential_access": 36,
+          "shell_download_pipe": 1,
+          "network_access": 9
+        },
+        "unsafe_path_or_link_count": 10,
+        "sha256": "cc83539755e8b54d1c6bb0c22bfa0314af5d9e617979070752ec29c210c29c17",
+        "bytes": 4324407
+      },
+      {
+        "repo": "microsoft/markitdown",
+        "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 234,
+          "files": 203,
+          "text_files_scanned": 136,
+          "execution_or_agent_surfaces": 2,
+          "dependency_or_build_manifests": 6,
+          "license_files": 2,
+          "docs": 6,
+          "executable_files": 4
+        },
+        "risk_pattern_file_counts": {
+          "process_execution": 6,
+          "credential_access": 7,
+          "network_access": 6,
+          "dynamic_execution": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "746b0a55e6b9c14b6a52a668a6c2f36485d3d6ddbae8cb9ab01cde7c940acf6b",
+        "bytes": 6188996
+      },
+      {
+        "repo": "BloopAI/vibe-kanban",
+        "commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 2548,
+          "files": 2241,
+          "text_files_scanned": 1793,
+          "execution_or_agent_surfaces": 152,
+          "links": 2,
+          "dependency_or_build_manifests": 49,
+          "license_files": 1,
+          "docs": 6,
+          "executable_files": 11
+        },
+        "risk_pattern_file_counts": {
+          "network_access": 27,
+          "credential_access": 64,
+          "dynamic_execution": 8,
+          "shell_download_pipe": 1,
+          "process_execution": 4
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "b9d17a1c4b251aadace3dadec7b42fdf0bdc5b9949a259c15681e633f23d2bef",
+        "bytes": 60734329
+      },
+      {
+        "repo": "ccusage/ccusage",
+        "commit": "7bbf43df7f8ae4a140cc703b26b40ec89c7f068f",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 2043,
+          "files": 1744,
+          "docs": 60,
+          "text_files_scanned": 713,
+          "execution_or_agent_surfaces": 26,
+          "executable_files": 42,
+          "license_files": 2,
+          "links": 1,
+          "dependency_or_build_manifests": 50,
+          "oversized_text_skipped": 1
+        },
+        "risk_pattern_file_counts": {
+          "shell_download_pipe": 1,
+          "network_access": 5,
+          "credential_access": 4,
+          "process_execution": 3,
+          "dynamic_execution": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "187fda8cd470deb844ef1f57d9a2fa168622a58eeb0e16785e9aa3136173e725",
+        "bytes": 6554485
+      },
+      {
+        "repo": "ciembor/agent-rules-books",
+        "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 260,
+          "files": 201,
+          "docs": 16,
+          "text_files_scanned": 199,
+          "license_files": 1,
+          "links": 14
+        },
+        "risk_pattern_file_counts": {},
+        "unsafe_path_or_link_count": 14,
+        "sha256": "d4789508d6b4c7bb8bba8264a6508526055305373e2d0c15cccc25e326e73e08",
+        "bytes": 1029843
+      },
+      {
+        "repo": "zanwei/design-dna",
+        "commit": "593e39bc9e3652734653bd75544a333d7d43615e",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 23,
+          "files": 18,
+          "license_files": 1,
+          "text_files_scanned": 11,
+          "docs": 7,
+          "dependency_or_build_manifests": 1
+        },
+        "risk_pattern_file_counts": {},
+        "unsafe_path_or_link_count": 0,
+        "sha256": "bb9798a0c3eb462da4c34eddf974a0f0af7ccef1737251419779166ed184f32a",
+        "bytes": 642848
+      },
+      {
+        "repo": "gosom/google-maps-scraper",
+        "commit": "0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 429,
+          "files": 345,
+          "text_files_scanned": 281,
+          "execution_or_agent_surfaces": 11,
+          "dependency_or_build_manifests": 4,
+          "license_files": 1,
+          "executable_files": 9,
+          "docs": 4
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 42,
+          "network_access": 14,
+          "shell_download_pipe": 5,
+          "dynamic_execution": 1,
+          "process_execution": 1
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "319465f747e53176b94b995631a2ebb31b5386ffa5535c0633fb1f54ef0c8fdd",
+        "bytes": 24232331
+      },
+      {
+        "repo": "doorlessai/stickman-video-director",
+        "commit": "cfe229e4ef6dd36febd540c9af40808a14124ed4",
+        "status": "downloaded_scanned",
+        "counts": {
+          "members": 3530,
+          "files": 3097,
+          "text_files_scanned": 1057,
+          "license_files": 2,
+          "docs": 51,
+          "execution_or_agent_surfaces": 3,
+          "executable_files": 4,
+          "dependency_or_build_manifests": 17
+        },
+        "risk_pattern_file_counts": {
+          "credential_access": 38,
+          "network_access": 40,
+          "process_execution": 65,
+          "dynamic_execution": 4
+        },
+        "unsafe_path_or_link_count": 0,
+        "sha256": "31b922e42ab05d729e5ec131601774c7e5fbb7724454c70bb073c04cdf79303e",
+        "bytes": 1206664197
+      }
+    ],
+    "total_text_files_scanned": 74089,
+    "oversized_text_skipped": 6,
+    "possible_credential_literal_file_count": 87
+  }
 }
