@@ -1,0 +1,913 @@
+{
+  "date": "2026-12-24",
+  "status": "bounded static intake review; quarantined; NOT approved to execute",
+  "method": "Read all 25 tar streams without extracting, importing, installing, or executing any member. Enumerated member types, documentation, license files, dependency/build manifests, executable mode, links and path safety. Sampled selected execution/agent surfaces (up to 4 MiB per repository, max 200 KB per file) for shell-pipe download, process execution, eval/exec, credential-access and prompt-instruction markers. Counts are heuristic indicators, not confirmed vulnerabilities. No dependency CVE scan or exhaustive line-by-line audit.",
+  "totals": {
+    "entries": 119097,
+    "files": 86551,
+    "dependency_manifests": 780,
+    "agent_or_execution_surfaces": 16254,
+    "sampled_text_files": 3654,
+    "executable_files": 635,
+    "documentation_files": 16013,
+    "sampled_risk_marker_files": 271,
+    "license_files": 7176,
+    "links": 1764,
+    "link_needs_review": 1755
+  },
+  "findings": [
+    "No absolute or traversal member names observed in archive entry paths. Link targets containing absolute paths or parent components were flagged conservatively; not proof of escape. Do not extract until safe link targets have been validated.",
+    "Agent instructions, hooks, plugins, shell scripts, browser automation and dependency manifests can execute code or access sensitive resources; install only individually reviewed components with least privilege.",
+    "Root license absent in OpenAI skills, OpenAI plugins, and Composio awesome-codex-skills; some have component licenses. Do not assume whole-archive redistribution rights. Skills catalog deprecated per pinned README.",
+    "Do not expose API keys, browser profiles, user files, external actions or paid APIs to archived tools by default.",
+    "GitHub generated source archives are pinned snapshots, not full Git history; LFS or submodule content may be separate."
+  ],
+  "entries": [
+    {
+      "repo": "openai/codex",
+      "commit": "1c48bf80c58773e3fd012667fa450b66cd5092c0",
+      "archive": "01-codex.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 12647,
+        "files": 11461,
+        "dependency_manifests": 202,
+        "agent_or_execution_surfaces": 186,
+        "sampled_text_files": 186,
+        "executable_files": 55,
+        "documentation_files": 70,
+        "sampled_risk_marker_files": 13,
+        "license_files": 10,
+        "links": 1
+      },
+      "root_license_paths": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "execution_surface_examples": [
+        ".github/actions/setup-msvc-env/setup-msvc-env.ps1",
+        ".github/scripts/archive-release-symbols-and-strip-binaries.sh",
+        ".github/scripts/build-codex-package-archive.sh",
+        ".github/scripts/build-macos-voice.sh",
+        ".github/scripts/compute-bazel-windows-path.ps1",
+        ".github/scripts/install-just-windows.ps1",
+        ".github/scripts/install-musl-build-tools.sh",
+        ".github/scripts/install-musl-openssl.sh"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/issue-deduplicator.yml",
+        ".github/workflows/issue-labeler.yml",
+        ".github/workflows/issue-translator.yml",
+        ".github/workflows/rust-release.yml",
+        "codex-cli/scripts/run_in_container.sh",
+        "codex-rs/app-server/tests/suite/v2/plugin_install.rs",
+        "codex-rs/core/src/compact_remote_v2_installation_tests.rs",
+        "codex-rs/skills/src/assets/samples/imagegen/SKILL.md"
+      ],
+      "sampled_bytes": 1355899
+    },
+    {
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "archive": "02-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 1031,
+        "files": 783,
+        "documentation_files": 109,
+        "license_files": 46,
+        "agent_or_execution_surfaces": 52,
+        "sampled_text_files": 52,
+        "executable_files": 10,
+        "sampled_risk_marker_files": 7
+      },
+      "root_license_paths": [],
+      "execution_surface_examples": [
+        "skills/.curated/aspnet-core/SKILL.md",
+        "skills/.curated/chatgpt-apps/SKILL.md",
+        "skills/.curated/cli-creator/SKILL.md",
+        "skills/.curated/cloudflare-deploy/SKILL.md",
+        "skills/.curated/define-goal/SKILL.md",
+        "skills/.curated/figma-code-connect-components/SKILL.md",
+        "skills/.curated/figma-create-design-system-rules/SKILL.md",
+        "skills/.curated/figma-create-design-system-rules/scripts/check_agents_md.sh"
+      ],
+      "risk_marker_samples": [
+        "skills/.curated/playwright/SKILL.md",
+        "skills/.curated/render-deploy/SKILL.md",
+        "skills/.curated/sentry/SKILL.md",
+        "skills/.curated/speech/SKILL.md",
+        "skills/.curated/transcribe/SKILL.md",
+        "skills/.system/imagegen/SKILL.md",
+        "skills/.system/skill-installer/scripts/install-skill-from-github.py"
+      ],
+      "sampled_bytes": 467801
+    },
+    {
+      "repo": "openai/plugins",
+      "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "archive": "03-plugins.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 8398,
+        "files": 5881,
+        "documentation_files": 781,
+        "agent_or_execution_surfaces": 719,
+        "sampled_text_files": 550,
+        "executable_files": 143,
+        "license_files": 22,
+        "sampled_risk_marker_files": 41,
+        "dependency_manifests": 28
+      },
+      "root_license_paths": [],
+      "execution_surface_examples": [
+        ".agents/skills/plugin-creator/SKILL.md",
+        "plugins/adobe/.codex-plugin/plugin.json",
+        "plugins/adobe/skills/adobe-batch-edit-photos/SKILL.md",
+        "plugins/adobe/skills/adobe-create-mockups/SKILL.md",
+        "plugins/adobe/skills/adobe-create-social-variations/SKILL.md",
+        "plugins/adobe/skills/adobe-design-from-template/SKILL.md",
+        "plugins/adobe/skills/adobe-edit-quick-cut/SKILL.md",
+        "plugins/adobe/skills/adobe-retouch-portraits/SKILL.md"
+      ],
+      "risk_marker_samples": [
+        "plugins/boltz-api-cli/skills/boltz-cli-setup/SKILL.md",
+        "plugins/cloudflare/skills/durable-objects/SKILL.md",
+        "plugins/cloudflare/skills/sandbox-sdk/SKILL.md",
+        "plugins/cloudflare/skills/wrangler/SKILL.md",
+        "plugins/coderabbit/skills/coderabbit-review/SKILL.md",
+        "plugins/codex-security/.mcp.json",
+        "plugins/daybreak-red-team/scripts/install-relay.mjs",
+        "plugins/daybreak-red-team/scripts/install.mjs"
+      ],
+      "sampled_bytes": 4195230
+    },
+    {
+      "repo": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "archive": "04-superpowers.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 312,
+        "files": 239,
+        "agent_or_execution_surfaces": 79,
+        "sampled_text_files": 79,
+        "license_files": 1,
+        "documentation_files": 19,
+        "executable_files": 61,
+        "dependency_manifests": 3,
+        "sampled_risk_marker_files": 5
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".antigravity-plugin/plugin.json",
+        ".claude-plugin/plugin.json",
+        ".codex-plugin/plugin.json",
+        ".cursor-plugin/plugin.json",
+        ".devin-plugin/plugin.json",
+        ".kimi-plugin/plugin.json",
+        ".muse-plugin/plugin.json",
+        ".opencode/INSTALL.md"
+      ],
+      "risk_marker_samples": [
+        "tests/antigravity/test-plugin-manifest.sh",
+        "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+        "tests/explicit-skill-requests/run-haiku-test.sh",
+        "tests/explicit-skill-requests/run-multiturn-test.sh",
+        "tests/explicit-skill-requests/run-test.sh"
+      ],
+      "sampled_bytes": 567813
+    },
+    {
+      "repo": "upstash/context7",
+      "commit": "6bbb0fa974fa42a943b330eb97de208eff56473f",
+      "archive": "05-context7.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 867,
+        "files": 696,
+        "documentation_files": 41,
+        "agent_or_execution_surfaces": 29,
+        "sampled_text_files": 29,
+        "sampled_risk_marker_files": 8,
+        "license_files": 9,
+        "dependency_manifests": 12
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/canary-release.yml",
+        ".github/workflows/ecr-deploy.yml",
+        ".github/workflows/mcp-registry.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/test.yml",
+        ".github/workflows/triage-library-report.yml",
+        "docs/installation.mdx",
+        "examples/eve-docs-agent/AGENTS.md"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/mcp-registry.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/test.yml",
+        "examples/eve-docs-agent/AGENTS.md",
+        "packages/pi/skills/context7-docs/SKILL.md",
+        "plugins/copilot/context7/.mcp.json",
+        "skills/context7-cli/SKILL.md",
+        "skills/find-docs/SKILL.md"
+      ],
+      "sampled_bytes": 68123
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "commit": "4e7cb56c5d241f000c744a4cbb7246666c8b5f09",
+      "archive": "06-awesome-llm-apps.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 2266,
+        "files": 1760,
+        "executable_files": 16,
+        "agent_or_execution_surfaces": 51,
+        "sampled_text_files": 51,
+        "sampled_risk_marker_files": 10,
+        "license_files": 10,
+        "documentation_files": 184,
+        "dependency_manifests": 168
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/app-ci.yml",
+        ".github/workflows/claude.yml",
+        ".github/workflows/skill-evals.yml",
+        "advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team/deploy.sh",
+        "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/docker.sh",
+        "advanced_llm_apps/excaliflow/mcp-app/plugin/install-antigravity.mjs",
+        "advanced_llm_apps/excaliflow/mcp-app/plugin/plugin.json",
+        "agent_skills/advisor-orchestrator-worker/SKILL.md"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/claude.yml",
+        "advanced_ai_agents/multi_agent_apps/agent_teams/ai_pr_review_agent_team/deploy.sh",
+        "advanced_llm_apps/excaliflow/mcp-app/plugin/install-antigravity.mjs",
+        "agent_skills/advisor-orchestrator-worker/SKILL.md",
+        "generative_ui_agents/ai-dashboard-canvas-agent/AGENTS.md",
+        "generative_ui_agents/ai-financial-coach-agent/entrypoint.sh",
+        "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills/mcp-apps-builder/SKILL.md",
+        "generative_ui_agents/generative-ui-starter-project/entrypoint.sh"
+      ],
+      "sampled_bytes": 167814
+    },
+    {
+      "repo": "KnowifyLab/Understand-Anything",
+      "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+      "archive": "07-Understand-Anything.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 822,
+        "files": 716,
+        "agent_or_execution_surfaces": 21,
+        "sampled_text_files": 21,
+        "license_files": 2,
+        "documentation_files": 24,
+        "dependency_manifests": 11,
+        "executable_files": 2,
+        "sampled_risk_marker_files": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".claude-plugin/plugin.json",
+        ".copilot-plugin/plugin.json",
+        ".cursor-plugin/plugin.json",
+        ".github/workflows/ci.yml",
+        ".github/workflows/deploy-homepage.yml",
+        "homepage/src/components/Install.astro",
+        "install.ps1",
+        "install.sh"
+      ],
+      "risk_marker_samples": [
+        "install.sh"
+      ],
+      "sampled_bytes": 165086
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "commit": "5c51bcf7ed3e6125c0980dffa02faf5257677779",
+      "archive": "08-playwright-mcp.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 57,
+        "files": 45,
+        "agent_or_execution_surfaces": 10,
+        "sampled_text_files": 10,
+        "sampled_risk_marker_files": 5,
+        "dependency_manifests": 3,
+        "license_files": 1,
+        "documentation_files": 2,
+        "executable_files": 4
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/agent-release.yml",
+        ".github/workflows/agent-review.yml",
+        ".github/workflows/agent-task.yml",
+        ".github/workflows/agent-triage.yml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish.yml",
+        ".github/workflows/weekly-roll-playwright.yml",
+        "AGENTS.md"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/agent-release.yml",
+        ".github/workflows/agent-review.yml",
+        ".github/workflows/agent-task.yml",
+        ".github/workflows/agent-triage.yml",
+        ".github/workflows/weekly-roll-playwright.yml"
+      ],
+      "sampled_bytes": 25332
+    },
+    {
+      "repo": "oraios/serena",
+      "commit": "4ae5e870e05804d7c05f296f199848061670bbcf",
+      "archive": "09-serena.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 1654,
+        "files": 1229,
+        "agent_or_execution_surfaces": 22,
+        "sampled_text_files": 22,
+        "sampled_risk_marker_files": 2,
+        "dependency_manifests": 16,
+        "license_files": 1,
+        "documentation_files": 6
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/codeql.yml",
+        ".github/workflows/codespell.yml",
+        ".github/workflows/create-release.yml",
+        ".github/workflows/docker.yml",
+        ".github/workflows/docs.yaml",
+        ".github/workflows/publish.yml",
+        ".github/workflows/pytest.yml",
+        ".github/workflows/python-versions.yml"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/docker.yml",
+        ".github/workflows/pytest.yml"
+      ],
+      "sampled_bytes": 77312
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "commit": "48e0c41310732af5a699763d7a98a7379ab304cb",
+      "archive": "10-agentic-awesome-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 66683,
+        "files": 46749,
+        "agent_or_execution_surfaces": 12999,
+        "sampled_text_files": 568,
+        "executable_files": 60,
+        "sampled_risk_marker_files": 72,
+        "license_files": 7025,
+        "documentation_files": 12839,
+        "dependency_manifests": 170,
+        "links": 2
+      },
+      "root_license_paths": [
+        "LICENSE",
+        "LICENSE-CONTENT"
+      ],
+      "execution_surface_examples": [
+        ".claude-plugin/plugin.json",
+        ".github/workflows/aas-agent-first-preview.yml",
+        ".github/workflows/aas-core-release.yml",
+        ".github/workflows/actionlint.yml",
+        ".github/workflows/catalog-distribution.yml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/codeql.yml",
+        ".github/workflows/dependency-review.yml"
+      ],
+      "risk_marker_samples": [
+        "AGENTS.md",
+        "plugins/aasb-aas-accessibility-inclusive-ux/skills/playwright-skill/SKILL.md",
+        "plugins/aasb-aas-ai-product-evaluation-ops/skills/analytics-product/SKILL.md",
+        "plugins/aasb-aas-api-platform-builder/skills/api-endpoint-builder/SKILL.md",
+        "plugins/aasb-aas-api-platform-builder/skills/api-security-best-practices/SKILL.md",
+        "plugins/aasb-aas-api-platform-builder/skills/auth-implementation-patterns/SKILL.md",
+        "plugins/aasb-aas-api-platform-builder/skills/k6-load-testing/SKILL.md",
+        "plugins/aasb-aas-api-platform-builder/skills/stripe-integration/SKILL.md"
+      ],
+      "sampled_bytes": 4198839
+    },
+    {
+      "repo": "wshobson/agents",
+      "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+      "archive": "11-agents.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 2112,
+        "files": 1253,
+        "agent_or_execution_surfaces": 361,
+        "sampled_text_files": 361,
+        "sampled_risk_marker_files": 23,
+        "links": 1,
+        "license_files": 1,
+        "dependency_manifests": 6,
+        "documentation_files": 210,
+        "executable_files": 11
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".cursor-plugin/plugin.json",
+        ".github/workflows/claude-code-review.yml",
+        ".github/workflows/code-quality.yml",
+        ".github/workflows/eval-report.yml",
+        ".github/workflows/mlops.yml",
+        ".github/workflows/validate.yml",
+        ".github/workflows/verified-clips.yml",
+        "AGENTS.md"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/eval-report.yml",
+        "plugins/agent-teams/skills/parallel-feature-development/SKILL.md",
+        "plugins/agent-teams/skills/task-coordination-strategies/SKILL.md",
+        "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
+        "plugins/blockchain-web3/skills/web3-testing/SKILL.md",
+        "plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
+        "plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
+        "plugins/cicd-automation/skills/secrets-management/SKILL.md"
+      ],
+      "sampled_bytes": 1310964
+    },
+    {
+      "repo": "VoltAgent/claude-code-skills",
+      "commit": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+      "archive": "12-claude-code-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 8,
+        "files": 6,
+        "license_files": 1,
+        "documentation_files": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [],
+      "risk_marker_samples": [],
+      "sampled_bytes": 0
+    },
+    {
+      "repo": "VoltAgent/awesome-codex-subagents",
+      "commit": "89cb1ca1e22d3576f0e995d223c18d40126e2dbc",
+      "archive": "13-awesome-codex-subagents.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 212,
+        "files": 196,
+        "license_files": 2,
+        "documentation_files": 15,
+        "agent_or_execution_surfaces": 1,
+        "sampled_text_files": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        "categories/09-meta-orchestration/agent-installer.toml"
+      ],
+      "risk_marker_samples": [],
+      "sampled_bytes": 2017
+    },
+    {
+      "repo": "composio-community/awesome-codex-skills",
+      "commit": "0930e1373789d2eda449039f7ac154b33031de89",
+      "archive": "14-awesome-codex-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 2013,
+        "files": 1101,
+        "documentation_files": 885,
+        "agent_or_execution_surfaces": 881,
+        "sampled_text_files": 881,
+        "license_files": 18,
+        "sampled_risk_marker_files": 15,
+        "dependency_manifests": 2,
+        "executable_files": 21
+      },
+      "root_license_paths": [],
+      "execution_surface_examples": [
+        "agent-deep-links/SKILL.md",
+        "brand-guidelines/SKILL.md",
+        "canvas-design/SKILL.md",
+        "changelog-generator/SKILL.md",
+        "codebase-migrate/SKILL.md",
+        "competitive-ads-extractor/SKILL.md",
+        "composio-skills/-21risk-automation/SKILL.md",
+        "composio-skills/-2chat-automation/SKILL.md"
+      ],
+      "risk_marker_samples": [
+        "codebase-migrate/SKILL.md",
+        "composio-skills/cloudflare-api-key-automation/SKILL.md",
+        "composio-skills/facebook-automation/SKILL.md",
+        "composio-skills/google-admin-automation/SKILL.md",
+        "composio-skills/neon-automation/SKILL.md",
+        "composio-skills/new-relic-automation/SKILL.md",
+        "connect-apps/SKILL.md",
+        "connect/SKILL.md"
+      ],
+      "sampled_bytes": 2999094
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "archive": "15-claude-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 7784,
+        "files": 4013,
+        "agent_or_execution_surfaces": 619,
+        "sampled_text_files": 619,
+        "links": 1731,
+        "link_needs_review": 1731,
+        "sampled_risk_marker_files": 50,
+        "license_files": 12,
+        "documentation_files": 571,
+        "executable_files": 139,
+        "dependency_manifests": 6
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".codex-plugin/plugin.json",
+        ".github/workflows/ci-quality-gate.yml",
+        ".github/workflows/claude-code-review.yml",
+        ".github/workflows/claude.yml",
+        ".github/workflows/docs-preview.yml",
+        ".github/workflows/enforce-pr-target.yml",
+        ".github/workflows/harness-compat.yml",
+        ".github/workflows/hero-sync.yml"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/pr-issue-auto-close.yml",
+        ".github/workflows/skill-evals.yml",
+        ".github/workflows/trigger-gate.yml",
+        ".github/workflows/virustotal-scan.yml",
+        "agent-launcher/skills/agent-launcher-orchestrator/SKILL.md",
+        "agent-launcher/skills/stage-launch/SKILL.md",
+        "c-level-agents/skills/cross-eval/SKILL.md",
+        "engineering-team/playwright-pro/skills/coverage/SKILL.md"
+      ],
+      "sampled_bytes": 4098022
+    },
+    {
+      "repo": "titanwings/distilly",
+      "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+      "archive": "16-distilly.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 156,
+        "files": 133,
+        "agent_or_execution_surfaces": 16,
+        "sampled_text_files": 16,
+        "sampled_risk_marker_files": 3,
+        "license_files": 1,
+        "documentation_files": 12,
+        "executable_files": 10,
+        "dependency_manifests": 2
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/publish-package.yml",
+        "INSTALL.md",
+        "INSTALL_EN.md",
+        "SKILL.md",
+        "tests/e2e/owner_discovery/setup.sh",
+        "tests/e2e/owner_discovery/turn.sh",
+        "tests/test_install_claude_generated_skill.py"
+      ],
+      "risk_marker_samples": [
+        "INSTALL.md",
+        "INSTALL_EN.md",
+        "tests/test_install_distilly.py"
+      ],
+      "sampled_bytes": 69431
+    },
+    {
+      "repo": "Yuan1z0825/nature-skills",
+      "commit": "14e087af4d798b2b096c7bd1f4d6d31e3ac928f5",
+      "archive": "17-nature-skills.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 1145,
+        "files": 917,
+        "agent_or_execution_surfaces": 41,
+        "sampled_text_files": 41,
+        "license_files": 3,
+        "documentation_files": 81,
+        "executable_files": 29,
+        "sampled_risk_marker_files": 2,
+        "dependency_manifests": 9
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/test-content-contracts.yml",
+        ".github/workflows/test-paper-trans.yml",
+        ".github/workflows/test-skill-tooling.yml",
+        ".github/workflows/update-star-history.yml",
+        ".github/workflows/validate-readme-mirror.yml",
+        ".github/workflows/validate-repository.yml",
+        ".github/workflows/validate-skill-index.yml",
+        ".github/workflows/validate-skill-metadata.yml"
+      ],
+      "risk_marker_samples": [
+        "skills/nature-academic-search/install.sh",
+        "skills/nature-downloader/SKILL.md"
+      ],
+      "sampled_bytes": 250622
+    },
+    {
+      "repo": "yamadashy/repomix",
+      "commit": "546f9c500fc824bb44191d576ee278e51895ab7a",
+      "archive": "18-repomix.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 1863,
+        "files": 1524,
+        "documentation_files": 16,
+        "agent_or_execution_surfaces": 54,
+        "sampled_text_files": 54,
+        "executable_files": 4,
+        "links": 12,
+        "link_needs_review": 10,
+        "dependency_manifests": 15,
+        "sampled_risk_marker_files": 4,
+        "license_files": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".agents/clawhub/SKILL.md",
+        ".agents/skills/agent-carnet/SKILL.md",
+        ".agents/skills/contextual-commit/SKILL.md",
+        ".agents/skills/verify-repomix/SKILL.md",
+        ".agents/skills/verify-repomix/scripts/verify.sh",
+        ".claude/plugins/repomix-commands/.claude-plugin/plugin.json",
+        ".claude/plugins/repomix-explorer/.claude-plugin/plugin.json",
+        ".claude/plugins/repomix-mcp/.claude-plugin/plugin.json"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/docker.yml",
+        ".github/workflows/jev-issue-labeler.yml",
+        ".github/workflows/jev-pr-labeler.yml",
+        "skills/repomix-explorer/SKILL.md"
+      ],
+      "sampled_bytes": 195522
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "commit": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+      "archive": "19-markitdown.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 234,
+        "files": 203,
+        "agent_or_execution_surfaces": 2,
+        "sampled_text_files": 2,
+        "sampled_risk_marker_files": 1,
+        "dependency_manifests": 6,
+        "license_files": 2,
+        "documentation_files": 6,
+        "executable_files": 4
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/pre-commit.yml",
+        ".github/workflows/tests.yml"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/tests.yml"
+      ],
+      "sampled_bytes": 5244
+    },
+    {
+      "repo": "BloopAI/vibe-kanban",
+      "commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "archive": "20-vibe-kanban.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 2548,
+        "files": 2241,
+        "agent_or_execution_surfaces": 25,
+        "sampled_text_files": 25,
+        "sampled_risk_marker_files": 4,
+        "links": 2,
+        "dependency_manifests": 49,
+        "license_files": 1,
+        "documentation_files": 6,
+        "executable_files": 11
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/pre-release.yml",
+        ".github/workflows/publish.yml",
+        ".github/workflows/relay-deploy-dev.yml",
+        ".github/workflows/relay-deploy-prod.yml",
+        ".github/workflows/relay-release.yml",
+        ".github/workflows/remote-deploy-dev.yml",
+        ".github/workflows/remote-deploy-prod.yml",
+        ".github/workflows/remote-release.yml"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/pre-release.yml",
+        "crates/remote/AGENTS.md",
+        "docs/AGENTS.md",
+        "scripts/release-local.sh"
+      ],
+      "sampled_bytes": 239616
+    },
+    {
+      "repo": "ccusage/ccusage",
+      "commit": "7bbf43df7f8ae4a140cc703b26b40ec89c7f068f",
+      "archive": "21-ccusage.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 2043,
+        "files": 1744,
+        "documentation_files": 60,
+        "agent_or_execution_surfaces": 47,
+        "sampled_text_files": 47,
+        "sampled_risk_marker_files": 2,
+        "executable_files": 42,
+        "license_files": 2,
+        "links": 1,
+        "dependency_manifests": 50
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".agents/skills/agent-sources/SKILL.md",
+        ".agents/skills/ast-grep/SKILL.md",
+        ".agents/skills/blacksmith-testbox/SKILL.md",
+        ".agents/skills/cmux-debug/SKILL.md",
+        ".agents/skills/code-comments/SKILL.md",
+        ".agents/skills/commit/SKILL.md",
+        ".agents/skills/create-pr/SKILL.md",
+        ".agents/skills/development/SKILL.md"
+      ],
+      "risk_marker_samples": [
+        ".agents/skills/blacksmith-testbox/SKILL.md",
+        ".github/workflows/pullfrog.yml"
+      ],
+      "sampled_bytes": 119837
+    },
+    {
+      "repo": "ciembor/agent-rules-books",
+      "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+      "archive": "22-agent-rules-books.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 260,
+        "files": 201,
+        "license_files": 1,
+        "documentation_files": 15,
+        "links": 14,
+        "link_needs_review": 14,
+        "agent_or_execution_surfaces": 14,
+        "sampled_text_files": 14
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        "a-philosophy-of-software-design/SKILL.md",
+        "clean-architecture/SKILL.md",
+        "clean-code/SKILL.md",
+        "code-complete/SKILL.md",
+        "designing-data-intensive-applications/SKILL.md",
+        "domain-driven-design-distilled/SKILL.md",
+        "domain-driven-design/SKILL.md",
+        "implementing-domain-driven-design/SKILL.md"
+      ],
+      "risk_marker_samples": [],
+      "sampled_bytes": 10193
+    },
+    {
+      "repo": "zanwei/design-dna",
+      "commit": "593e39bc9e3652734653bd75544a333d7d43615e",
+      "archive": "23-design-dna.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 23,
+        "files": 18,
+        "license_files": 1,
+        "documentation_files": 7,
+        "agent_or_execution_surfaces": 1,
+        "sampled_text_files": 1,
+        "dependency_manifests": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        "SKILL.md"
+      ],
+      "risk_marker_samples": [],
+      "sampled_bytes": 8429
+    },
+    {
+      "repo": "gosom/google-maps-scraper",
+      "commit": "0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+      "archive": "24-google-maps-scraper.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 429,
+        "files": 345,
+        "agent_or_execution_surfaces": 14,
+        "sampled_text_files": 14,
+        "sampled_risk_marker_files": 2,
+        "dependency_manifests": 4,
+        "license_files": 1,
+        "executable_files": 9,
+        "documentation_files": 4
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        ".github/workflows/build-images.yml",
+        ".github/workflows/build.yml",
+        ".github/workflows/publish.yml",
+        ".github/workflows/release.yml",
+        ".github/workflows/tag-images.yml",
+        "AGENTS.md",
+        "INSTALL_FOR_AGENTS.md",
+        "install.sh"
+      ],
+      "risk_marker_samples": [
+        ".github/workflows/build-images.yml",
+        ".github/workflows/tag-images.yml"
+      ],
+      "sampled_bytes": 49229
+    },
+    {
+      "repo": "doorlessai/stickman-video-director",
+      "commit": "cfe229e4ef6dd36febd540c9af40808a14124ed4",
+      "archive": "25-stickman-video-director.tar.gz",
+      "status": "tar_stream_parsed",
+      "counts": {
+        "entries": 3530,
+        "files": 3097,
+        "license_files": 2,
+        "documentation_files": 49,
+        "agent_or_execution_surfaces": 10,
+        "sampled_text_files": 10,
+        "executable_files": 4,
+        "dependency_manifests": 17,
+        "sampled_risk_marker_files": 1
+      },
+      "root_license_paths": [
+        "LICENSE"
+      ],
+      "execution_surface_examples": [
+        "docs/scripts/optimize-readme-previews.sh",
+        "docs/tests/verify-classic-character.sh",
+        "docs/tests/verify-readmes.sh",
+        "skills/directing-stickman-videos/SKILL.md",
+        "skills/directing-stickman-videos/references/b-style-installed-workflow.md",
+        "skills/directing-stickman-videos/references/b10-installed-workflow.md",
+        "skills/directing-stickman-videos/references/b6-installed-production.md",
+        "skills/directing-stickman-videos/references/b8-installed-workflow.md"
+      ],
+      "risk_marker_samples": [
+        "skills/directing-stickman-videos/tests/b8_installation_test.py"
+      ],
+      "sampled_bytes": 101891
+    }
+  ]
+}
