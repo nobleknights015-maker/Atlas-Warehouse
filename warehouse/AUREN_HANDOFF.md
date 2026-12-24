@@ -4,7 +4,7 @@
 
 Repository: https://github.com/nobleknights015-maker/Atlas-Warehouse
 
-Inventory: 114 active records; 0 open work orders.
+Inventory: 115 active records; 0 open work orders.
 
 ## Retrieval procedure
 
@@ -17,7 +17,7 @@ To deposit public-safe, source-backed lessons, submit an authorized /atlas recei
 - **asset-standards**: 24
 - **engine**: 7
 - **lore**: 1
-- **operations**: 1
+- **operations**: 2
 - **pixel-art**: 47
 - **research**: 13
 - **workflow**: 21
@@ -279,6 +279,14 @@ Source: https://github.com/nobleknights015-maker/bearframe-rpg-engine/actions/ru
 Ghost Grid constructs are ancient advanced machines with accumulated age, heavy wear, overgrowth, and mechanical faults. Echo Frames are distinct old Ghost Grid-era sentient Frames, often humanoid or hulking with layered armor, exposed systems, torn fabric, and individualized silhouettes. They are weathered and overgrown too, with conspicuous glitches, memory/display instability, actuator failures, and unpredictable motion. Character reference sheets for Fract, Relay, Ruin, Murmur, and Bastion guide appearance. Broken details must be intentional and readable, not shortcuts for poor sprite anatomy.
 
 Source: Founder-approved Bearframe RPG reference images and art-direction corrections, Nov 2026. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/lore/lore-ghost-grid-and-echo-frame-anci-e08d91cd6e.json)
+
+### Atlas Tool Hub 0.1.0
+
+**operations · unverified** · operations-atlas-tool-hub-0-1-0-794d9b0f2a
+
+Integrated a searchable registry and read-only archive utility for 25 pinned tools; all archive hashes verified, 27 local unit tests passed; upstream executable runtimes remain deferred pending targeted review.
+
+Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/tree/f2042409dcddf999dcb0f97dd81da4369a11d025/warehouse/tool_hub. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/operations/operations-atlas-tool-hub-0-1-0-794d9b0f2a.json)
 
 ### Atlas Warehouse intake recovery and schema repair 2026-12-24
 

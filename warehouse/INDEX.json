@@ -3,13 +3,13 @@
   "purpose": "Public project-knowledge retrieval for Auren and Atlas VI",
   "source_repository": "nobleknights015-maker/Atlas-Warehouse",
   "privacy": "PUBLIC: no private chats, credentials or personal memories",
-  "record_count": 114,
+  "record_count": 115,
   "open_order_count": 0,
   "aisles": {
     "asset-standards": 24,
     "engine": 7,
     "lore": 1,
-    "operations": 1,
+    "operations": 2,
     "pixel-art": 47,
     "research": 13,
     "workflow": 21
@@ -584,6 +584,22 @@
       "source": "Founder-approved Bearframe RPG reference images and art-direction corrections, Nov 2026",
       "updated_at": "2026-11-11T02:05:05+00:00",
       "summary": "Ghost Grid constructs are ancient advanced machines with accumulated age, heavy wear, overgrowth, and mechanical faults. Echo Frames are distinct old Ghost Grid-era sentient Frames, often humanoid or hulking with layered armor, exposed systems, torn fabric, and individualized silhouettes. They are weathered and overgrown too, with conspicuous glitches, memory/display instability, actuator failures, and unpredictable motion. Character reference sheets for Fract, Relay, Ruin, Murmur, and Bastion guide appearance. Broken details must be intentional and readable, not shortcuts for poor sprite anatomy."
+    },
+    {
+      "id": "operations-atlas-tool-hub-0-1-0-794d9b0f2a",
+      "title": "Atlas Tool Hub 0.1.0",
+      "kind": "operations",
+      "confidence": "unverified",
+      "tags": [
+        "agent-tools",
+        "security",
+        "tool-hub",
+        "warehouse"
+      ],
+      "path": "warehouse/records/operations/operations-atlas-tool-hub-0-1-0-794d9b0f2a.json",
+      "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/tree/f2042409dcddf999dcb0f97dd81da4369a11d025/warehouse/tool_hub",
+      "updated_at": "2026-12-24T19:59:04+00:00",
+      "summary": "Integrated a searchable registry and read-only archive utility for 25 pinned tools; all archive hashes verified, 27 local unit tests passed; upstream executable runtimes remain deferred pending targeted review."
     },
     {
       "id": "operations-atlas-warehouse-intake-recover-6041adee7e",
