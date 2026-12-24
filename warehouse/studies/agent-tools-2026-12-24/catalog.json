@@ -3,8 +3,8 @@
   "title": "Atlas Warehouse agent tool acquisition catalog",
   "date": "2026-12-24",
   "source": "User-provided 25-tool screenshot; repository identities independently confirmed through GitHub metadata",
-  "policy": "Commit-pinned upstream snapshots downloaded without executing any third-party code. This public repository stores searchable metadata, not rehosted archives; archived bytes are being retained in the owner's private archive collection. All items are quarantined for review. Licenses vary by repository and component. GitHub snapshots exclude git history and may omit submodule/LFS contents.",
-  "archive_location": "Private owner's source archive collection; filenames and hashes below; source URLs are independently retrievable.",
+  "policy": "Commit-pinned upstream snapshots downloaded and statically reviewed without executing third-party code. Public Warehouse stores searchable metadata only. Original archives persist in the owner's private ChatGPT Library folder; all entries quarantined. License terms vary by repository and component. GitHub snapshots exclude git history and may omit submodule/LFS contents.",
+  "archive_location": "Owner's private Library folder: Atlas Warehouse - Source Archive 2026-12-24. Contains 24 complete tar.gz files and 6 numbered parts for repository 25. Public index contains no private IDs.",
   "entries": [
     {
       "ordinal": 1,
@@ -19,7 +19,7 @@
       "sha256": "a2185b042fa4d5cdd4f622fac1ebc6ff580d6ecd7258ee6325a41b83e1d6dfa4",
       "bytes": 26901585,
       "license": "Apache-2.0 (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 2,
@@ -34,7 +34,7 @@
       "sha256": "d0610c3eb29cfede17ba5aca1544817b317a03915a82037942958e2f54007ddf",
       "bytes": 1451583,
       "license": "per-skill LICENSE.txt (see README)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 3,
@@ -49,7 +49,7 @@
       "sha256": "0fe8a8c011c3e0397441110d404e5568a95d52135a626ce533906e2493e1be77",
       "bytes": 30867123,
       "license": "root LICENSE not located; per-component/license review required",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 4,
@@ -64,7 +64,7 @@
       "sha256": "b45c9fc95dcee3f1bbad6b102cacc344e75e019aad38ed1452913193a9ce2cd7",
       "bytes": 586047,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 5,
@@ -79,7 +79,7 @@
       "sha256": "ddbd0899a3a60e51c5eb315a70c76d66ce093f01268aceedbd802fc4f571f406",
       "bytes": 22713758,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 6,
@@ -94,7 +94,7 @@
       "sha256": "0759bf2e417ff29c1a88641f65c1548e12598af89619c7480bf532893feef579",
       "bytes": 36240907,
       "license": "Apache-2.0 (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 7,
@@ -109,7 +109,7 @@
       "sha256": "5769c7ca0a921791b87a15107c6d9070a57f3e933b2f53fd049c400a805a897b",
       "bytes": 25287823,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 8,
@@ -124,7 +124,7 @@
       "sha256": "032a07fd4a846091fb1be922c7c2a855f5a5cac7ee49e566f5c8ccb8fa7f0792",
       "bytes": 72415,
       "license": "Apache-2.0 (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 9,
@@ -139,7 +139,7 @@
       "sha256": "b91e7cc604e7a742628705159c79247575b17fc5306b969292486445aaac712d",
       "bytes": 2953914,
       "license": "mixed/component-specific (see LICENSE)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 10,
@@ -154,7 +154,7 @@
       "sha256": "5b3e75047e97e0aa4650e435992c1cf461191df04a455fd60931cbedad6fc934",
       "bytes": 232434166,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 11,
@@ -169,7 +169,7 @@
       "sha256": "166c6bf46a3e8eb07c54f5644005f08470a904ac807d395438afa8656ca94925",
       "bytes": 2564857,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 12,
@@ -184,7 +184,7 @@
       "sha256": "f7678f47eedaf2cb1c7de085b9b0bebea3de9a1dcc58def44f686f9efa2588f5",
       "bytes": 140833,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 13,
@@ -199,7 +199,7 @@
       "sha256": "a82297380629708f3a69070cabdfadaf7438d523a9dbf97201b2fe5ad864657f",
       "bytes": 167093,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 14,
@@ -214,7 +214,7 @@
       "sha256": "e9ece4c8175543079780626718b04a146dda83f4ad40f1e367053c8d9a5c30a0",
       "bytes": 4457151,
       "license": "root LICENSE not located; per-component/license review required",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 15,
@@ -229,7 +229,7 @@
       "sha256": "c9d175d93fcc9c8ada65f83e9ad01a0f6000fdee1041b06517bd9b4f469cab92",
       "bytes": 10972486,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 16,
@@ -244,7 +244,7 @@
       "sha256": "8a2d42765139c94b5b530eec74ed507b44cd4607e1c9a6e3a3ed93c349d45747",
       "bytes": 1261911,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 17,
@@ -259,7 +259,7 @@
       "sha256": "6fba6ab085e605c002c0cec85e60aee72dd5f75137cfda77474d3acfc62bfc19",
       "bytes": 37384098,
       "license": "Apache-2.0 (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 18,
@@ -274,7 +274,7 @@
       "sha256": "cc83539755e8b54d1c6bb0c22bfa0314af5d9e617979070752ec29c210c29c17",
       "bytes": 4324407,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 19,
@@ -289,7 +289,7 @@
       "sha256": "746b0a55e6b9c14b6a52a668a6c2f36485d3d6ddbae8cb9ab01cde7c940acf6b",
       "bytes": 6188996,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 20,
@@ -304,7 +304,7 @@
       "sha256": "b9d17a1c4b251aadace3dadec7b42fdf0bdc5b9949a259c15681e633f23d2bef",
       "bytes": 60734329,
       "license": "Apache-2.0 (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 21,
@@ -319,7 +319,7 @@
       "sha256": "187fda8cd470deb844ef1f57d9a2fa168622a58eeb0e16785e9aa3136173e725",
       "bytes": 6554485,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 22,
@@ -334,7 +334,7 @@
       "sha256": "d4789508d6b4c7bb8bba8264a6508526055305373e2d0c15cccc25e326e73e08",
       "bytes": 1029843,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 23,
@@ -349,7 +349,7 @@
       "sha256": "bb9798a0c3eb462da4c34eddf974a0f0af7ccef1737251419779166ed184f32a",
       "bytes": 642848,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 24,
@@ -364,7 +364,7 @@
       "sha256": "319465f747e53176b94b995631a2ebb31b5386ffa5535c0633fb1f54ef0c8fdd",
       "bytes": 24232331,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     },
     {
       "ordinal": 25,
@@ -379,7 +379,7 @@
       "sha256": "31b922e42ab05d729e5ec131601774c7e5fbb7724454c70bb073c04cdf79303e",
       "bytes": 1206664197,
       "license": "MIT-style (root)",
-      "intake_status": "downloaded; not installed; security review required before execution"
+      "intake_status": "downloaded; private persistent archive size verified; static review completed; quarantined/not installed"
     }
   ],
   "split_archive": {
@@ -411,5 +411,13 @@
         "name": "25-stickman-video-director.tar.gz.part-05"
       }
     ]
+  },
+  "storage_verification": {
+    "status": "verified persistent listing",
+    "repo_count": 25,
+    "stored_file_count": 30,
+    "total_bytes": 1746829186,
+    "verification": "All 30 stored filenames and byte sizes matched local archives/parts after upload; original local archives and parts SHA-256 computed. Concatenated six parts validated against full archive SHA-256. Remote content was not re-downloaded byte-for-byte.",
+    "review": "warehouse/studies/agent-tools-2026-12-24/security-review.json"
   }
 }
