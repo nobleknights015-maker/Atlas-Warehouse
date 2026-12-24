@@ -18,5 +18,7 @@
   "path": "warehouse/records/research/research-starbound-frontier-bedrock-worldbuilding-2026-11-23.json",
   "source": "warehouse/studies/starbound-frontier-bedrock-worldbuilding-research-2026-11-23.md",
   "updated_at": "2026-11-23T21:30:00+00:00",
-  "summary": "Public-safe in-depth study based on direct pack inspection and Bedrock creator documentation. Five-world identity matrix; preserve Minecraft survival loop; matching 16x16 terrain textures; distinct ecology, settlements, NPC roles, sci-fi enemies, machinery, vehicle and dimension constraints, integration/QA rules. [PACK]/[DOC]/[DESIGN]/[TEST] evidence labels preserved. No paid pack assets bundled."
+  "summary": "Public-safe in-depth study based on direct pack inspection and Bedrock creator documentation. Five-world identity matrix; preserve Minecraft survival loop; matching 16x16 terrain textures; distinct ecology, settlements, NPC roles, sci-fi enemies, machinery, vehicle and dimension constraints, integration/QA rules. [PACK]/[DOC]/[DESIGN]/[TEST] evidence labels preserved. No paid pack assets bundled.",
+  "created_at": "2026-11-23T21:28:15+00:00",
+  "visibility": "public"
 }
