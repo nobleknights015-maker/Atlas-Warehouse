@@ -282,7 +282,7 @@ Source: Founder-approved Bearframe RPG reference images and art-direction correc
 
 ### Atlas Tool Hub 0.1.0
 
-**operations · unverified** · operations-atlas-tool-hub-0-1-0-794d9b0f2a
+**operations · tested** · operations-atlas-tool-hub-0-1-0-794d9b0f2a
 
 Integrated a searchable registry and read-only archive utility for 25 pinned tools; all archive hashes verified, 27 local unit tests passed; upstream executable runtimes remain deferred pending targeted review.
 
