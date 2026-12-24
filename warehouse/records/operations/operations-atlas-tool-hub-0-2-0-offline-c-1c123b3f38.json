@@ -1,0 +1,17 @@
+{
+  "id": "operations-atlas-tool-hub-0-2-0-offline-c-1c123b3f38",
+  "kind": "operations",
+  "title": "Atlas Tool Hub 0.2.0 offline components",
+  "summary": "Bundled and smoke-tested three exact upstream standalone Python utilities for notebook creation, runbook checks and subtitle cleanup; observed existing Codex CLI; all 25 archive sources indexed and pinned, no full upstream pinned runtime installations and no extra services.",
+  "tags": [
+    "agent-tools",
+    "installation",
+    "offline",
+    "tool-hub"
+  ],
+  "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/5201c68700cba05dc55825f3c44d25ee02733707/warehouse/tool_hub/runtime-status.json",
+  "confidence": "unverified",
+  "visibility": "public",
+  "created_at": "2026-12-24T20:05:20+00:00",
+  "updated_at": "2026-12-24T20:05:20+00:00"
+}

@@ -4,7 +4,7 @@
 
 Repository: https://github.com/nobleknights015-maker/Atlas-Warehouse
 
-Inventory: 115 active records; 0 open work orders.
+Inventory: 116 active records; 0 open work orders.
 
 ## Retrieval procedure
 
@@ -17,7 +17,7 @@ To deposit public-safe, source-backed lessons, submit an authorized /atlas recei
 - **asset-standards**: 24
 - **engine**: 7
 - **lore**: 1
-- **operations**: 2
+- **operations**: 3
 - **pixel-art**: 47
 - **research**: 13
 - **workflow**: 21
@@ -287,6 +287,14 @@ Source: Founder-approved Bearframe RPG reference images and art-direction correc
 Integrated a searchable registry and read-only archive utility for 25 pinned tools; all archive hashes verified, 27 local unit tests passed; upstream executable runtimes remain deferred pending targeted review.
 
 Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/tree/f2042409dcddf999dcb0f97dd81da4369a11d025/warehouse/tool_hub. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/operations/operations-atlas-tool-hub-0-1-0-794d9b0f2a.json)
+
+### Atlas Tool Hub 0.2.0 offline components
+
+**operations · unverified** · operations-atlas-tool-hub-0-2-0-offline-c-1c123b3f38
+
+Bundled and smoke-tested three exact upstream standalone Python utilities for notebook creation, runbook checks and subtitle cleanup; observed existing Codex CLI; all 25 archive sources indexed and pinned, no full upstream pinned runtime installations and no extra services.
+
+Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/5201c68700cba05dc55825f3c44d25ee02733707/warehouse/tool_hub/runtime-status.json. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/operations/operations-atlas-tool-hub-0-2-0-offline-c-1c123b3f38.json)
 
 ### Atlas Warehouse intake recovery and schema repair 2026-12-24
 
