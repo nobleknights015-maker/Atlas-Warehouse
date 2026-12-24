@@ -3,12 +3,13 @@
   "purpose": "Public project-knowledge retrieval for Auren and Atlas VI",
   "source_repository": "nobleknights015-maker/Atlas-Warehouse",
   "privacy": "PUBLIC: no private chats, credentials or personal memories",
-  "record_count": 113,
+  "record_count": 114,
   "open_order_count": 0,
   "aisles": {
     "asset-standards": 24,
     "engine": 7,
     "lore": 1,
+    "operations": 1,
     "pixel-art": 47,
     "research": 13,
     "workflow": 21
@@ -583,6 +584,25 @@
       "source": "Founder-approved Bearframe RPG reference images and art-direction corrections, Nov 2026",
       "updated_at": "2026-11-11T02:05:05+00:00",
       "summary": "Ghost Grid constructs are ancient advanced machines with accumulated age, heavy wear, overgrowth, and mechanical faults. Echo Frames are distinct old Ghost Grid-era sentient Frames, often humanoid or hulking with layered armor, exposed systems, torn fabric, and individualized silhouettes. They are weathered and overgrown too, with conspicuous glitches, memory/display instability, actuator failures, and unpredictable motion. Character reference sheets for Fract, Relay, Ruin, Murmur, and Bastion guide appearance. Broken details must be intentional and readable, not shortcuts for poor sprite anatomy."
+    },
+    {
+      "id": "operations-atlas-warehouse-intake-recover-6041adee7e",
+      "title": "Atlas Warehouse intake recovery and schema repair 2026-12-24",
+      "kind": "operations",
+      "confidence": "unverified",
+      "tags": [
+        "atlas",
+        "github-actions",
+        "intake",
+        "maintenance",
+        "recovery",
+        "validation",
+        "warehouse"
+      ],
+      "path": "warehouse/records/operations/operations-atlas-warehouse-intake-recover-6041adee7e.json",
+      "source": "https://github.com/nobleknights015-maker/Atlas-Warehouse/commit/ece02c1001487b867189c52e44a72536b40effbb ; https://github.com/nobleknights015-maker/Atlas-Warehouse/actions/runs/51652876357 ; https://github.com/nobleknights015-maker/Atlas-Warehouse/actions/runs/51655023565",
+      "updated_at": "2026-12-24T19:49:10+00:00",
+      "summary": "Intake run 51652876357 failed because the Starbound Frontier research record lacked created_at and public visibility. Restored created_at from original commit 44fc0758b3a3ac4faeb073f2fa60c85b5d72ac57 and set visibility to public without altering research content. Repair commit ece02c1001487b867189c52e44a72536b40effbb; locally validated all 112 existing records and passed 21 tests. GitHub validation run 51655023565 and retried intake run 51652876357 both passed; master index readback confirmed 113 records including the 25-tool source catalog. For future intake failures inspect runner logs, validate all records, repair metadata from provenance, retry the failed workflow, then verify index and record. No third-party tool execution."
     },
     {
       "id": "pixel-art-anchored-stance-test-for-six-l-25c7c62237",

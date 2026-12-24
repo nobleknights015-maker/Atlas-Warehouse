@@ -4,7 +4,7 @@
 
 Repository: https://github.com/nobleknights015-maker/Atlas-Warehouse
 
-Inventory: 113 active records; 0 open work orders.
+Inventory: 114 active records; 0 open work orders.
 
 ## Retrieval procedure
 
@@ -17,6 +17,7 @@ To deposit public-safe, source-backed lessons, submit an authorized /atlas recei
 - **asset-standards**: 24
 - **engine**: 7
 - **lore**: 1
+- **operations**: 1
 - **pixel-art**: 47
 - **research**: 13
 - **workflow**: 21
@@ -278,6 +279,14 @@ Source: https://github.com/nobleknights015-maker/bearframe-rpg-engine/actions/ru
 Ghost Grid constructs are ancient advanced machines with accumulated age, heavy wear, overgrowth, and mechanical faults. Echo Frames are distinct old Ghost Grid-era sentient Frames, often humanoid or hulking with layered armor, exposed systems, torn fabric, and individualized silhouettes. They are weathered and overgrown too, with conspicuous glitches, memory/display instability, actuator failures, and unpredictable motion. Character reference sheets for Fract, Relay, Ruin, Murmur, and Bastion guide appearance. Broken details must be intentional and readable, not shortcuts for poor sprite anatomy.
 
 Source: Founder-approved Bearframe RPG reference images and art-direction corrections, Nov 2026. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/lore/lore-ghost-grid-and-echo-frame-anci-e08d91cd6e.json)
+
+### Atlas Warehouse intake recovery and schema repair 2026-12-24
+
+**operations · unverified** · operations-atlas-warehouse-intake-recover-6041adee7e
+
+Intake run 51652876357 failed because the Starbound Frontier research record lacked created_at and public visibility. Restored created_at from original commit 44fc0758b3a3ac4faeb073f2fa60c85b5d72ac57 and set visibility to public without altering research content. Repair commit ece02c1001487b867189c52e44a72536b40effbb; locally validated all 112 existing records and passed 21 tests. GitHub validation run 51655023565 and retried intake run 51652876357 both passed; master index readback confirmed 113 records including the 25-tool source catalog. For future intake failures inspect runner logs, validate all records, repair metadata from provenance, retry the failed workflow, then verify index and record. No third-party tool execution.
+
+Source: https://github.com/nobleknights015-maker/Atlas-Warehouse/commit/ece02c1001487b867189c52e44a72536b40effbb ; https://github.com/nobleknights015-maker/Atlas-Warehouse/actions/runs/51652876357 ; https://github.com/nobleknights015-maker/Atlas-Warehouse/actions/runs/51655023565. [Record](https://github.com/nobleknights015-maker/Atlas-Warehouse/blob/main/warehouse/records/operations/operations-atlas-warehouse-intake-recover-6041adee7e.json)
 
 ### Anchored stance test for six-leg pixel-art rigs
 
